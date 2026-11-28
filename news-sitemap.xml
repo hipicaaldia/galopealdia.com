@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.galopealdia.com/noticias/20261128-wendigo-gana-la-coral-gold-cup-de-newbury-y-jamie-snowden-ya-piensa-en-el-grand</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Galope al Día</news:name>
+        <news:language>es</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-28T21:35:38+01:00</news:publication_date>
+      <news:title>Wendigo gana la Coral Gold Cup de Newbury y Jamie Snowden ya piensa en el Grand National</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.galopealdia.com/noticias/20261128-alexei-gana-por-una-nariz-la-fighting-fifth-hurdle-de-newcastle-ante</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Galope al Día</news:name>
+        <news:language>es</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-28T21:35:39+01:00</news:publication_date>
+      <news:title>Alexei gana por una nariz la Fighting Fifth Hurdle de Newcastle ante Mydaddypaddy</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.galopealdia.com/noticias/20261128-bracket-buster-gana-la-clark-stakes-de-churchill-downs-y-leading-change-ganador</loc>
     <news:news>
       <news:publication>
@@ -46,17 +68,6 @@
     </news:news>
   </url>
   <url>
-    <loc>https://www.galopealdia.com/noticias/20261126-ombudsman-saldra-por-el-8-y-calandagan-por-el-9-en-la-japan-cup-del-domingo-en</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Galope al Día</news:name>
-        <news:language>es</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-26T13:36:46+01:00</news:publication_date>
-      <news:title>Ombudsman saldrá por el 8 y Calandagan por el 9 en la Japan Cup del domingo en Tokio</news:title>
-    </news:news>
-  </url>
-  <url>
     <loc>https://www.galopealdia.com/noticias/20261126-constitution-hill-cuarto-en-el-floodlit-stakes-de-kempton-henderson-le-da</loc>
     <news:news>
       <news:publication>
@@ -65,39 +76,6 @@
       </news:publication>
       <news:publication_date>2026-11-26T21:36:34+01:00</news:publication_date>
       <news:title>Constitution Hill, cuarto en el Floodlit Stakes de Kempton: Henderson le da descanso hasta la primavera</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.galopealdia.com/noticias/20261126-la-sequia-obliga-a-cheltenham-a-correr-su-reunion-de-navidad-en-el-old-course-y</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Galope al Día</news:name>
-        <news:language>es</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-26T13:36:46+01:00</news:publication_date>
-      <news:title>La sequía obliga a Cheltenham a correr su reunión de Navidad en el Old Course y a suspender el Cross Country</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.galopealdia.com/noticias/20261126-jonjo-o-neill-jr-montara-a-alexei-en-una-fighting-fifth-hurdle-de-seis-en-la-que</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Galope al Día</news:name>
-        <news:language>es</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-26T13:36:46+01:00</news:publication_date>
-      <news:title>Jonjo O&amp;#39;Neill Jr montará a Alexei en una Fighting Fifth Hurdle de seis en la que Golden Ace defiende el título</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.galopealdia.com/noticias/20261126-la-bha-hace-definitivas-desde-el-30-de-noviembre-las-nuevas-salidas-de-las</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Galope al Día</news:name>
-        <news:language>es</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-26T13:36:46+01:00</news:publication_date>
-      <news:title>La BHA hace definitivas desde el 30 de noviembre las nuevas salidas de las carreras de obstáculos</news:title>
     </news:news>
   </url>
 </urlset>
