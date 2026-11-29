@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.galopealdia.com/noticias/20261129-master-carth-gana-el-gladiateur-y-silent-faith-arrasa-en-el-veil-picard-en-el</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Galope al Día</news:name>
+        <news:language>es</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-29T21:34:55+01:00</news:publication_date>
+      <news:title>Master Carth gana el Gladiateur y Silent Faith arrasa en el Veil Picard en el cierre del otoño de La Zarzuela</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.galopealdia.com/noticias/20261129-ombudsman-se-despide-con-la-japan-cup-y-vuelve-a-batir-a-calandagan-en-tokio</loc>
     <news:news>
       <news:publication>
@@ -10,6 +21,17 @@
       </news:publication>
       <news:publication_date>2026-11-29T13:34:42+01:00</news:publication_date>
       <news:title>Ombudsman se despide con la Japan Cup y vuelve a batir a Calandagan en Tokio</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.galopealdia.com/noticias/20261129-wodhooh-gana-la-hatton-s-grace-hurdle-de-fairyhouse-y-teahupoo-se-queda-sin-su</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Galope al Día</news:name>
+        <news:language>es</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-29T21:34:54+01:00</news:publication_date>
+      <news:title>Wodhooh gana la Hatton&amp;#39;s Grace Hurdle de Fairyhouse y Teahupoo se queda sin su cuarta victoria</news:title>
     </news:news>
   </url>
   <url>
@@ -43,28 +65,6 @@
       </news:publication>
       <news:publication_date>2026-11-28T13:36:30+01:00</news:publication_date>
       <news:title>Bracket Buster gana la Clark Stakes de Churchill Downs y Leading Change, ganador del Travers, pierde por primera vez</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.galopealdia.com/noticias/20261127-soldier-reeves-gana-la-long-distance-hurdle-de-newbury-en-su-estreno-sobre-tres</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Galope al Día</news:name>
-        <news:language>es</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-27T21:36:03+01:00</news:publication_date>
-      <news:title>Soldier Reeves gana la Long Distance Hurdle de Newbury en su estreno sobre tres millas y se postula para la Stayers&amp;#39; Hurdle</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.galopealdia.com/noticias/20261127-teahupoo-busca-en-fairyhouse-una-cuarta-hatton-s-grace-que-nadie-ha-ganado-nunca</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Galope al Día</news:name>
-        <news:language>es</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-27T13:34:53+01:00</news:publication_date>
-      <news:title>Teahupoo busca en Fairyhouse una cuarta Hatton&amp;#39;s Grace que nadie ha ganado nunca, frente a Jimmy Du Seuil y Wodhooh</news:title>
     </news:news>
   </url>
 </urlset>

@@ -49,7 +49,19 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://www.galopealdia.com/noticias/20261129-master-carth-gana-el-gladiateur-y-silent-faith-arrasa-en-el-veil-picard-en-el</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://www.galopealdia.com/noticias/20261129-ombudsman-se-despide-con-la-japan-cup-y-vuelve-a-batir-a-calandagan-en-tokio</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.galopealdia.com/noticias/20261129-wodhooh-gana-la-hatton-s-grace-hurdle-de-fairyhouse-y-teahupoo-se-queda-sin-su</loc>
     <lastmod>2026-11-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
@@ -223,12 +235,6 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.galopealdia.com/noticias/20261121-wincanton-y-catterick-cambian-de-fecha-para-que-el-turf-despida-a-tom-o-brien</loc>
-    <lastmod>2026-11-21</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://www.galopealdia.com/noticias/20261121-ace-impact-bajara-a-25-000-eur-en-2027-y-charles-darwin-debutara-como-semental-a</loc>
     <lastmod>2026-11-21</lastmod>
     <changefreq>weekly</changefreq>
@@ -236,6 +242,12 @@
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261121-constitution-hill-vuelve-a-kempton-park-con-oisin-murphy-en-la-silla</loc>
+    <lastmod>2026-11-21</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.galopealdia.com/noticias/20261121-wincanton-y-catterick-cambian-de-fecha-para-que-el-turf-despida-a-tom-o-brien</loc>
     <lastmod>2026-11-21</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
