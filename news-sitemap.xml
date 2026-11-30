@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.galopealdia.com/noticias/20261130-come-walk-with-me-da-la-sorpresa-en-la-drinmore-de-fairyhouse-y-regala-a-eddie</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Galope al Día</news:name>
+        <news:language>es</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-30T13:49:45+01:00</news:publication_date>
+      <news:title>Come Walk With Me da la sorpresa en la Drinmore de Fairyhouse y regala a Eddie Cawley su primer Grado 1</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.galopealdia.com/noticias/20261129-master-carth-gana-el-gladiateur-y-silent-faith-arrasa-en-el-veil-picard-en-el</loc>
     <news:news>
       <news:publication>
@@ -54,17 +65,6 @@
       </news:publication>
       <news:publication_date>2026-11-28T21:35:39+01:00</news:publication_date>
       <news:title>Alexei gana por una nariz la Fighting Fifth Hurdle de Newcastle ante Mydaddypaddy</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.galopealdia.com/noticias/20261128-bracket-buster-gana-la-clark-stakes-de-churchill-downs-y-leading-change-ganador</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Galope al Día</news:name>
-        <news:language>es</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-28T13:36:30+01:00</news:publication_date>
-      <news:title>Bracket Buster gana la Clark Stakes de Churchill Downs y Leading Change, ganador del Travers, pierde por primera vez</news:title>
     </news:news>
   </url>
 </urlset>
