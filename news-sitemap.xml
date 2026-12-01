@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.galopealdia.com/noticias/20261201-ryan-moore-mejor-jockey-del-mundo-por-quinta-vez-un-record-en-el-premio-longines</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Galope al Día</news:name>
+        <news:language>es</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-01T21:34:44+01:00</news:publication_date>
+      <news:title>Ryan Moore, mejor jockey del mundo por quinta vez, un récord en el premio Longines de la IFHA</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.galopealdia.com/noticias/20261201-muere-a-los-95-anos-neville-begg-entrenador-de-emancipation-y-miembro-del-salon</loc>
     <news:news>
       <news:publication>
@@ -43,17 +54,6 @@
       </news:publication>
       <news:publication_date>2026-11-29T21:34:55+01:00</news:publication_date>
       <news:title>Master Carth gana el Gladiateur y Silent Faith arrasa en el Veil Picard en el cierre del otoño de La Zarzuela</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.galopealdia.com/noticias/20261129-ombudsman-se-despide-con-la-japan-cup-y-vuelve-a-batir-a-calandagan-en-tokio</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Galope al Día</news:name>
-        <news:language>es</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-29T13:34:42+01:00</news:publication_date>
-      <news:title>Ombudsman se despide con la Japan Cup y vuelve a batir a Calandagan en Tokio</news:title>
     </news:news>
   </url>
   <url>
