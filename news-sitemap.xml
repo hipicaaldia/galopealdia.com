@@ -12,4 +12,26 @@
       <news:title>Pronóstico Pineda (martes 8 de diciembre): Cachopo, favorito en el Premio 1. Cruzcampo</news:title>
     </news:news>
   </url>
+  <url>
+    <loc>https://www.galopealdia.com/noticias/20261207-lulamba-gana-el-peterborough-chase-y-henderson-contempla-el-king-george</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Galope al Día</news:name>
+        <news:language>es</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T22:47:08+01:00</news:publication_date>
+      <news:title>Lulamba gana el Peterborough Chase y Henderson contempla el King George</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.galopealdia.com/noticias/20261207-mikki-fight-bate-por-una-cabeza-a-wilson-tesoro-en-la-champions-cup</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Galope al Día</news:name>
+        <news:language>es</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T22:47:08+01:00</news:publication_date>
+      <news:title>Mikki Fight bate por una cabeza a Wilson Tesoro en la Champions Cup</news:title>
+    </news:news>
+  </url>
 </urlset>
