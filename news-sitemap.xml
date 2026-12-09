@@ -57,6 +57,17 @@
     </news:news>
   </url>
   <url>
+    <loc>https://www.galopealdia.com/noticias/20261209-un-hermano-de-douvan-y-jonbon-bate-el-record-mundial-de-un-potro-de-obstaculos</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Galope al Día</news:name>
+        <news:language>es</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T21:36:03+01:00</news:publication_date>
+      <news:title>Un hermano de Douvan y Jonbon bate el récord mundial de un potro de obstáculos: 275.000 euros en Goffs</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.galopealdia.com/noticias/20261209-galileo-del-derby-de-2001-a-doce-titulos-de-campeon-de-sementales-en-coolmore</loc>
     <news:news>
       <news:publication>
@@ -76,17 +87,6 @@
       </news:publication>
       <news:publication_date>2026-12-09T10:04:02+01:00</news:publication_date>
       <news:title>Walk In The Park arrasa en la venta de diciembre de Goffs: suyos los cuatro potros más caros</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.galopealdia.com/noticias/20261208-pronostico-la-zarzuela-martes-8-de-diciembre-cachopo-favorito-en-el-premio-1</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Galope al Día</news:name>
-        <news:language>es</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T20:55:39+01:00</news:publication_date>
-      <news:title>Pronóstico Pineda (martes 8 de diciembre): Cachopo, favorito en el Premio 1. Cruzcampo</news:title>
     </news:news>
   </url>
   <url>
