@@ -2,6 +2,39 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.galopealdia.com/noticias/20261209-dpd-sera-el-primer-patrocinador-que-de-nombre-al-festival-de-cheltenham-desde</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Galope al Día</news:name>
+        <news:language>es</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T10:04:02+01:00</news:publication_date>
+      <news:title>DPD será el primer patrocinador que dé nombre al Festival de Cheltenham, desde 2027</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.galopealdia.com/noticias/20261209-galileo-del-derby-de-2001-a-doce-titulos-de-campeon-de-sementales-en-coolmore</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Galope al Día</news:name>
+        <news:language>es</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T10:04:03+01:00</news:publication_date>
+      <news:title>Galileo, del Derby de 2001 a doce títulos de campeón de sementales en Coolmore</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.galopealdia.com/noticias/20261209-walk-in-the-park-arrasa-en-la-venta-de-diciembre-de-goffs-suyos-los-cuatro</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Galope al Día</news:name>
+        <news:language>es</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T10:04:02+01:00</news:publication_date>
+      <news:title>Walk In The Park arrasa en la venta de diciembre de Goffs: suyos los cuatro potros más caros</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.galopealdia.com/noticias/20261208-pronostico-la-zarzuela-martes-8-de-diciembre-cachopo-favorito-en-el-premio-1</loc>
     <news:news>
       <news:publication>
