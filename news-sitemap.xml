@@ -13,6 +13,17 @@
     </news:news>
   </url>
   <url>
+    <loc>https://www.galopealdia.com/noticias/20261210-muere-luca-cumani-el-entrenador-de-dos-derbys-de-epsom-y-maestro-de-frankie</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Galope al Día</news:name>
+        <news:language>es</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T21:34:13+01:00</news:publication_date>
+      <news:title>Muere Luca Cumani, el entrenador de dos Derbys de Epsom y maestro de Frankie Dettori, a los 77 años</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.galopealdia.com/noticias/20261210-balding-le-da-la-vuelta-a-o-brien-en-la-lucha-por-el-titulo-de-entrenador</loc>
     <news:news>
       <news:publication>
@@ -32,6 +43,17 @@
       </news:publication>
       <news:publication_date>2026-12-10T13:36:05+01:00</news:publication_date>
       <news:title>Hong Kong Cup: Voyage Bubble saldrá por el cajón 13 y los dos de Graffard, por el 9 y el 10</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.galopealdia.com/noticias/20261210-goffs-cierra-su-venta-de-diciembre-de-obstaculos-con-record-1115-millones-por</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Galope al Día</news:name>
+        <news:language>es</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T21:34:12+01:00</news:publication_date>
+      <news:title>Goffs cierra su venta de diciembre de obstáculos con récord: 11,15 millones por 523 potros, un 25 % más</news:title>
     </news:news>
   </url>
   <url>
