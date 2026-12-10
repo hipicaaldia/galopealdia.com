@@ -262,7 +262,7 @@ main { max-width: 1500px; margin: 2rem auto; padding: 0 1.5rem; }
 .agenda-lista { list-style: none; margin: 0; padding: 0; }
 .agenda-item {
   display: grid;
-  grid-template-columns: 42px 1fr;
+  grid-template-columns: 1fr;
   gap: .6rem;
   padding: .6rem .8rem .6rem .65rem;
   border-bottom: 1px solid #E6DCCB;
@@ -387,6 +387,20 @@ main { max-width: 1500px; margin: 2rem auto; padding: 0 1.5rem; }
   border-style: dashed !important;
   cursor: default;
 }
+.agenda-mas {
+  display: block;
+  margin: .5rem .8rem .2rem;
+  padding: .45rem .6rem;
+  text-align: center;
+  font-size: .78rem;
+  font-weight: 600;
+  color: var(--c-primario);
+  background: #F3EADC;
+  border: 1px solid #E6DCCB;
+  border-radius: 3px;
+  text-decoration: none;
+}
+.agenda-mas:hover { background: #EBDDC6; }
 .agenda-pie {
   font-size: .68rem;
   color: var(--c-muted);
