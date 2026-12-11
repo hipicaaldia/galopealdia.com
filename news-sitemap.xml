@@ -2,6 +2,50 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.galopealdia.com/noticias/20261211-aidan-o-brien-da-por-perdido-el-titulo-de-entrenadores-britanico-no-correra-mas</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Galope al Día</news:name>
+        <news:language>es</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T13:46:48+01:00</news:publication_date>
+      <news:title>Aidan O&amp;#39;Brien da por perdido el título de entrenadores británico: no correrá más en Gran Bretaña y Andrew Balding será campeón por primera vez</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.galopealdia.com/noticias/20261211-minnie-hauk-correra-en-la-hong-kong-cup-su-probable-ultima-carrera-y-despues-ira</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Galope al Día</news:name>
+        <news:language>es</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T13:46:47+01:00</news:publication_date>
+      <news:title>Minnie Hauk correrá en la Hong Kong Cup su probable última carrera y después irá a Kentucky para ser cubierta por Justify</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.galopealdia.com/noticias/20261211-hong-kong-mile-my-wish-saldra-por-el-10-el-mismo-cajon-con-el-que-gano-la</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Galope al Día</news:name>
+        <news:language>es</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T13:46:45+01:00</news:publication_date>
+      <news:title>Hong Kong Mile: My Wish saldrá por el 10, el mismo cajón con el que ganó la Champions Mile, ante una ofensiva extranjera</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.galopealdia.com/noticias/20261211-hong-kong-vase-benvenuto-cellini-saldra-por-el-cajon-5-y-puede-dar-a-aidan-o</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Galope al Día</news:name>
+        <news:language>es</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T13:46:46+01:00</news:publication_date>
+      <news:title>Hong Kong Vase: Benvenuto Cellini saldrá por el cajón 5 y puede dar a Aidan O&amp;#39;Brien su Grupo 1 número 29 del año, un récord</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.galopealdia.com/noticias/20261210-el-fin-de-semana-turf-dos-hermanas-el-domingo-y-cuatro-grupo-i-en-hong-kong</loc>
     <news:news>
       <news:publication>
@@ -79,61 +123,6 @@
     </news:news>
   </url>
   <url>
-    <loc>https://www.galopealdia.com/noticias/20261209-lulamba-final-demand-y-jagwar-entre-los-19-inscritos-que-siguen-en-el-king</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Galope al Día</news:name>
-        <news:language>es</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09T10:16:00+01:00</news:publication_date>
-      <news:title>Lulamba, Final Demand y Jagwar, entre los 19 inscritos que siguen en el King George VI Chase</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.galopealdia.com/noticias/20261209-arqana-cierra-su-venta-de-diciembre-con-537-millones-y-un-record-de-35-millones</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Galope al Día</news:name>
-        <news:language>es</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09T13:34:14+01:00</news:publication_date>
-      <news:title>Arqana cierra su venta de diciembre con 53,7 millones y un récord de 3,5 millones por la madre de Constitution River</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.galopealdia.com/noticias/20261209-france-galop-da-marcha-atras-los-castrados-no-podran-correr-el-arco-de-triunfo</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Galope al Día</news:name>
-        <news:language>es</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09T10:32:55+01:00</news:publication_date>
-      <news:title>France Galop da marcha atrás: los castrados no podrán correr el Arco de Triunfo en 2027, según Paris-Turf</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.galopealdia.com/noticias/20261209-billy-loughnane-gana-su-carrera-numero-270-del-ano-y-bate-el-record-de-sir</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Galope al Día</news:name>
-        <news:language>es</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09T10:32:55+01:00</news:publication_date>
-      <news:title>Billy Loughnane gana su carrera número 270 del año y bate el récord de Sir Gordon Richards, vigente desde 1947</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.galopealdia.com/noticias/20261209-dpd-sera-el-primer-patrocinador-que-de-nombre-al-festival-de-cheltenham-desde</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Galope al Día</news:name>
-        <news:language>es</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09T10:04:02+01:00</news:publication_date>
-      <news:title>DPD será el primer patrocinador que dé nombre al Festival de Cheltenham, desde 2027</news:title>
-    </news:news>
-  </url>
-  <url>
     <loc>https://www.galopealdia.com/noticias/20261209-un-hermano-de-douvan-y-jonbon-bate-el-record-mundial-de-un-potro-de-obstaculos</loc>
     <news:news>
       <news:publication>
@@ -142,28 +131,6 @@
       </news:publication>
       <news:publication_date>2026-12-09T21:36:03+01:00</news:publication_date>
       <news:title>Un hermano de Douvan y Jonbon bate el récord mundial de un potro de obstáculos: 275.000 euros en Goffs</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.galopealdia.com/noticias/20261209-galileo-del-derby-de-2001-a-doce-titulos-de-campeon-de-sementales-en-coolmore</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Galope al Día</news:name>
-        <news:language>es</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09T10:04:03+01:00</news:publication_date>
-      <news:title>Galileo, del Derby de 2001 a doce títulos de campeón de sementales en Coolmore</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.galopealdia.com/noticias/20261209-walk-in-the-park-arrasa-en-la-venta-de-diciembre-de-goffs-suyos-los-cuatro</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Galope al Día</news:name>
-        <news:language>es</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09T10:04:02+01:00</news:publication_date>
-      <news:title>Walk In The Park arrasa en la venta de diciembre de Goffs: suyos los cuatro potros más caros</news:title>
     </news:news>
   </url>
 </urlset>
