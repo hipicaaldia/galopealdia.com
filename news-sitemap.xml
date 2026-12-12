@@ -2,6 +2,39 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.galopealdia.com/noticias/20261212-madara-gana-la-december-gold-cup-de-cheltenham-y-frena-el-doblete-de</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Galope al Día</news:name>
+        <news:language>es</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T21:36:28+01:00</news:publication_date>
+      <news:title>Madara gana la December Gold Cup de Cheltenham y frena el doblete de Meetmebythesea, que acabó tercero</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.galopealdia.com/noticias/20261212-el-tribunal-supremo-de-estados-unidos-decidira-si-es-constitucional-la-hisa-la</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Galope al Día</news:name>
+        <news:language>es</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T21:36:28+01:00</news:publication_date>
+      <news:title>El Tribunal Supremo de Estados Unidos decidirá si es constitucional la HISA, la autoridad que regula las carreras del país</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.galopealdia.com/noticias/20261212-ryan-moore-elegido-mejor-jockey-del-mundo-por-quinta-vez-un-record-por-dos</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Galope al Día</news:name>
+        <news:language>es</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T21:36:28+01:00</news:publication_date>
+      <news:title>Ryan Moore, elegido mejor jockey del mundo por quinta vez, un récord, por dos puntos sobre James McDonald</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.galopealdia.com/noticias/20261211-aidan-o-brien-da-por-perdido-el-titulo-de-entrenadores-britanico-no-correra-mas</loc>
     <news:news>
       <news:publication>
@@ -43,83 +76,6 @@
       </news:publication>
       <news:publication_date>2026-12-11T13:46:46+01:00</news:publication_date>
       <news:title>Hong Kong Vase: Benvenuto Cellini saldrá por el cajón 5 y puede dar a Aidan O&amp;#39;Brien su Grupo 1 número 29 del año, un récord</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.galopealdia.com/noticias/20261210-el-fin-de-semana-turf-dos-hermanas-el-domingo-y-cuatro-grupo-i-en-hong-kong</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Galope al Día</news:name>
-        <news:language>es</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T03:25:20+01:00</news:publication_date>
-      <news:title>El fin de semana turf: Dos Hermanas el domingo y cuatro Grupo I en Hong Kong</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.galopealdia.com/noticias/20261210-muere-luca-cumani-el-entrenador-de-dos-derbys-de-epsom-y-maestro-de-frankie</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Galope al Día</news:name>
-        <news:language>es</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T21:34:13+01:00</news:publication_date>
-      <news:title>Muere Luca Cumani, el entrenador de dos Derbys de Epsom y maestro de Frankie Dettori, a los 77 años</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.galopealdia.com/noticias/20261210-balding-le-da-la-vuelta-a-o-brien-en-la-lucha-por-el-titulo-de-entrenador</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Galope al Día</news:name>
-        <news:language>es</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T03:25:19+01:00</news:publication_date>
-      <news:title>Balding le da la vuelta a O&amp;#39;Brien en la lucha por el título de entrenador británico</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.galopealdia.com/noticias/20261210-hong-kong-cup-voyage-bubble-saldra-por-el-cajon-13-y-los-dos-de-graffard-por-el</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Galope al Día</news:name>
-        <news:language>es</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T13:36:05+01:00</news:publication_date>
-      <news:title>Hong Kong Cup: Voyage Bubble saldrá por el cajón 13 y los dos de Graffard, por el 9 y el 10</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.galopealdia.com/noticias/20261210-goffs-cierra-su-venta-de-diciembre-de-obstaculos-con-record-1115-millones-por</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Galope al Día</news:name>
-        <news:language>es</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T21:34:12+01:00</news:publication_date>
-      <news:title>Goffs cierra su venta de diciembre de obstáculos con récord: 11,15 millones por 523 potros, un 25 % más</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.galopealdia.com/noticias/20261210-hong-kong-sprint-ka-ying-rising-saldra-por-el-cajon-6-al-lado-de-la-japonesa</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Galope al Día</news:name>
-        <news:language>es</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T13:36:06+01:00</news:publication_date>
-      <news:title>Hong Kong Sprint: Ka Ying Rising saldrá por el cajón 6, al lado de la japonesa Puro Magic, en busca de su tercera victoria seguida</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.galopealdia.com/noticias/20261210-james-mcdonald-gana-por-fin-el-campeonato-internacional-de-jockeys-de-happy</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Galope al Día</news:name>
-        <news:language>es</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T13:36:06+01:00</news:publication_date>
-      <news:title>James McDonald gana por fin el Campeonato Internacional de Jockeys de Happy Valley, en su undécima participación</news:title>
     </news:news>
   </url>
 </urlset>
