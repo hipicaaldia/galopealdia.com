@@ -122,15 +122,4 @@
       <news:title>James McDonald gana por fin el Campeonato Internacional de Jockeys de Happy Valley, en su undécima participación</news:title>
     </news:news>
   </url>
-  <url>
-    <loc>https://www.galopealdia.com/noticias/20261209-un-hermano-de-douvan-y-jonbon-bate-el-record-mundial-de-un-potro-de-obstaculos</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Galope al Día</news:name>
-        <news:language>es</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09T21:36:03+01:00</news:publication_date>
-      <news:title>Un hermano de Douvan y Jonbon bate el récord mundial de un potro de obstáculos: 275.000 euros en Goffs</news:title>
-    </news:news>
-  </url>
 </urlset>
