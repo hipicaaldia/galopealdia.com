@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.galopealdia.com/noticias/20261213-fernando-perez-firma-en-dos-hermanas-el-primer-triplete-de-su-carrera-con-krabi</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Galope al Día</news:name>
+        <news:language>es</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T21:35:31+01:00</news:publication_date>
+      <news:title>Fernando Pérez firma en Dos Hermanas el primer triplete de su carrera con Krabi, Imonfire y Xmas</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.galopealdia.com/noticias/20261213-little-paradise-gana-la-hong-kong-mile-por-un-cuello-a-helios-express-con-james</loc>
     <news:news>
       <news:publication>
@@ -76,50 +87,6 @@
       </news:publication>
       <news:publication_date>2026-12-12T21:36:28+01:00</news:publication_date>
       <news:title>El Tribunal Supremo de Estados Unidos decidirá si es constitucional la HISA, la autoridad que regula las carreras del país</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.galopealdia.com/noticias/20261211-aidan-o-brien-da-por-perdido-el-titulo-de-entrenadores-britanico-no-correra-mas</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Galope al Día</news:name>
-        <news:language>es</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11T13:46:48+01:00</news:publication_date>
-      <news:title>Aidan O&amp;#39;Brien da por perdido el título de entrenadores británico: no correrá más en Gran Bretaña y Andrew Balding será campeón por primera vez</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.galopealdia.com/noticias/20261211-minnie-hauk-correra-en-la-hong-kong-cup-su-probable-ultima-carrera-y-despues-ira</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Galope al Día</news:name>
-        <news:language>es</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11T13:46:47+01:00</news:publication_date>
-      <news:title>Minnie Hauk correrá en la Hong Kong Cup su probable última carrera y después irá a Kentucky para ser cubierta por Justify</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.galopealdia.com/noticias/20261211-hong-kong-mile-my-wish-saldra-por-el-10-el-mismo-cajon-con-el-que-gano-la</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Galope al Día</news:name>
-        <news:language>es</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11T13:46:45+01:00</news:publication_date>
-      <news:title>Hong Kong Mile: My Wish saldrá por el 10, el mismo cajón con el que ganó la Champions Mile, ante una ofensiva extranjera</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.galopealdia.com/noticias/20261211-hong-kong-vase-benvenuto-cellini-saldra-por-el-cajon-5-y-puede-dar-a-aidan-o</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Galope al Día</news:name>
-        <news:language>es</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11T13:46:46+01:00</news:publication_date>
-      <news:title>Hong Kong Vase: Benvenuto Cellini saldrá por el cajón 5 y puede dar a Aidan O&amp;#39;Brien su Grupo 1 número 29 del año, un récord</news:title>
     </news:news>
   </url>
 </urlset>
