@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.galopealdia.com/noticias/20261214-dan-skelton-llega-a-200-ganadores-en-la-temporada-con-un-doblete-en-carlisle-y</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Galope al Día</news:name>
+        <news:language>es</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T21:36:03+01:00</news:publication_date>
+      <news:title>Dan Skelton llega a 200 ganadores en la temporada con un doblete en Carlisle y se acerca al récord de 243 de Martin Pipe</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.galopealdia.com/noticias/20261214-minnie-hauk-y-true-love-se-retiran-tras-hong-kong-las-dos-yeguas-de-aidan-o</loc>
     <news:news>
       <news:publication>
