@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.galopealdia.com/noticias/20261214-nab-wood-repite-en-carlisle-y-apunta-a-la-final-pertemps-de-cheltenham</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Galope al Día</news:name>
+        <news:language>es</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T03:23:50+01:00</news:publication_date>
+      <news:title>Nab Wood repite en Carlisle y apunta a la final Pertemps de Cheltenham</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.galopealdia.com/noticias/20261213-fernando-perez-firma-en-dos-hermanas-el-primer-triplete-de-su-carrera-con-krabi</loc>
     <news:news>
       <news:publication>
