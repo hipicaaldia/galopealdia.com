@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.galopealdia.com/noticias/20261215-france-galop-lo-confirma-el-arco-de-triunfo-seguira-cerrado-a-los-castrados-en</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Galope al Día</news:name>
+        <news:language>es</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T13:36:38+01:00</news:publication_date>
+      <news:title>France Galop lo confirma: el Arco de Triunfo seguirá cerrado a los castrados en 2027 y su reunión pasará a tres días en ParisLongchamp</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.galopealdia.com/noticias/20261214-dan-skelton-llega-a-200-ganadores-en-la-temporada-con-un-doblete-en-carlisle-y</loc>
     <news:news>
       <news:publication>
@@ -98,28 +109,6 @@
       </news:publication>
       <news:publication_date>2026-12-13T13:36:59+01:00</news:publication_date>
       <news:title>Kyoko Maekawa, primera mujer que entrena a un ganador de Grado 1 en Japón, con G T Maika en el Hanshin Juvenile Fillies</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.galopealdia.com/noticias/20261212-madara-gana-la-december-gold-cup-de-cheltenham-y-frena-el-doblete-de</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Galope al Día</news:name>
-        <news:language>es</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T21:36:28+01:00</news:publication_date>
-      <news:title>Madara gana la December Gold Cup de Cheltenham y frena el doblete de Meetmebythesea, que acabó tercero</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.galopealdia.com/noticias/20261212-el-tribunal-supremo-de-estados-unidos-decidira-si-es-constitucional-la-hisa-la</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Galope al Día</news:name>
-        <news:language>es</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T21:36:28+01:00</news:publication_date>
-      <news:title>El Tribunal Supremo de Estados Unidos decidirá si es constitucional la HISA, la autoridad que regula las carreras del país</news:title>
     </news:news>
   </url>
 </urlset>
