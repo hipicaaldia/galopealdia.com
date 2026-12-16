@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.galopealdia.com/noticias/20261216-la-venta-sapphire-de-tattersalls-ireland-supera-por-primera-vez-el-millon-de</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Galope al Día</news:name>
+        <news:language>es</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T13:33:40+01:00</news:publication_date>
+      <news:title>La venta Sapphire de Tattersalls Ireland supera por primera vez el millón de euros y bate su récord con un potro de New Bay por 78.000</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.galopealdia.com/noticias/20261215-france-galop-lo-confirma-el-arco-de-triunfo-seguira-cerrado-a-los-castrados-en</loc>
     <news:news>
       <news:publication>
@@ -32,83 +43,6 @@
       </news:publication>
       <news:publication_date>2026-12-14T13:33:52+01:00</news:publication_date>
       <news:title>Minnie Hauk y True Love se retiran tras Hong Kong: las dos yeguas de Aidan O&amp;#39;Brien, con siete Grupo 1 entre ambas, irán a Justify</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.galopealdia.com/noticias/20261214-nab-wood-repite-en-carlisle-y-apunta-a-la-final-pertemps-de-cheltenham</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Galope al Día</news:name>
-        <news:language>es</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T03:23:50+01:00</news:publication_date>
-      <news:title>Nab Wood repite en Carlisle y apunta a la final Pertemps de Cheltenham</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.galopealdia.com/noticias/20261213-fernando-perez-firma-en-dos-hermanas-el-primer-triplete-de-su-carrera-con-krabi</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Galope al Día</news:name>
-        <news:language>es</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-13T21:35:31+01:00</news:publication_date>
-      <news:title>Fernando Pérez firma en Dos Hermanas el primer triplete de su carrera con Krabi, Imonfire y Xmas</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.galopealdia.com/noticias/20261213-little-paradise-gana-la-hong-kong-mile-por-un-cuello-a-helios-express-con-james</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Galope al Día</news:name>
-        <news:language>es</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-13T13:37:00+01:00</news:publication_date>
-      <news:title>Little Paradise gana la Hong Kong Mile por un cuello a Helios Express con James McDonald y Danny Shum</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.galopealdia.com/noticias/20261213-massive-sovereign-gana-la-hong-kong-cup-por-una-cabeza-a-almaqam-y-hong-kong-se</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Galope al Día</news:name>
-        <news:language>es</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-13T13:36:59+01:00</news:publication_date>
-      <news:title>Massive Sovereign gana la Hong Kong Cup por una cabeza a Almaqam y Hong Kong se lleva los cuatro Grupo 1 de Sha Tin</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.galopealdia.com/noticias/20261213-ka-ying-rising-primer-caballo-que-gana-tres-veces-el-hong-kong-sprint</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Galope al Día</news:name>
-        <news:language>es</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-13T13:37:00+01:00</news:publication_date>
-      <news:title>Ka Ying Rising, primer caballo que gana tres veces el Hong Kong Sprint</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.galopealdia.com/noticias/20261213-numbers-gana-el-hong-kong-vase-y-benvenuto-cellini-cuarto-deja-a-aidan-o-brien</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Galope al Día</news:name>
-        <news:language>es</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-13T13:37:00+01:00</news:publication_date>
-      <news:title>Numbers gana el Hong Kong Vase y Benvenuto Cellini, cuarto, deja a Aidan O&amp;#39;Brien sin su Grupo 1 número 29 del año</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.galopealdia.com/noticias/20261213-kyoko-maekawa-primera-mujer-que-entrena-a-un-ganador-de-grado-1-en-japon-con-g-t</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Galope al Día</news:name>
-        <news:language>es</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-13T13:36:59+01:00</news:publication_date>
-      <news:title>Kyoko Maekawa, primera mujer que entrena a un ganador de Grado 1 en Japón, con G T Maika en el Hanshin Juvenile Fillies</news:title>
     </news:news>
   </url>
 </urlset>
