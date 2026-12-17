@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.galopealdia.com/noticias/20261217-palace-pier-cinco-veces-ganador-de-grupo-1-deja-dalham-hall-y-cubrira-en-turquia</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Galope al Día</news:name>
+        <news:language>es</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T13:39:03+01:00</news:publication_date>
+      <news:title>Palace Pier, cinco veces ganador de Grupo 1, deja Dalham Hall y cubrirá en Turquía con Wise Approach desde 2027</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.galopealdia.com/noticias/20261216-la-venta-sapphire-de-tattersalls-ireland-supera-por-primera-vez-el-millon-de</loc>
     <news:news>
       <news:publication>
@@ -10,39 +21,6 @@
       </news:publication>
       <news:publication_date>2026-12-16T13:33:40+01:00</news:publication_date>
       <news:title>La venta Sapphire de Tattersalls Ireland supera por primera vez el millón de euros y bate su récord con un potro de New Bay por 78.000</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.galopealdia.com/noticias/20261215-france-galop-lo-confirma-el-arco-de-triunfo-seguira-cerrado-a-los-castrados-en</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Galope al Día</news:name>
-        <news:language>es</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T13:36:38+01:00</news:publication_date>
-      <news:title>France Galop lo confirma: el Arco de Triunfo seguirá cerrado a los castrados en 2027 y su reunión pasará a tres días en ParisLongchamp</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.galopealdia.com/noticias/20261214-dan-skelton-llega-a-200-ganadores-en-la-temporada-con-un-doblete-en-carlisle-y</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Galope al Día</news:name>
-        <news:language>es</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T21:36:03+01:00</news:publication_date>
-      <news:title>Dan Skelton llega a 200 ganadores en la temporada con un doblete en Carlisle y se acerca al récord de 243 de Martin Pipe</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.galopealdia.com/noticias/20261214-minnie-hauk-y-true-love-se-retiran-tras-hong-kong-las-dos-yeguas-de-aidan-o</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Galope al Día</news:name>
-        <news:language>es</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T13:33:52+01:00</news:publication_date>
-      <news:title>Minnie Hauk y True Love se retiran tras Hong Kong: las dos yeguas de Aidan O&amp;#39;Brien, con siete Grupo 1 entre ambas, irán a Justify</news:title>
     </news:news>
   </url>
 </urlset>
