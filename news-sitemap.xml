@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.galopealdia.com/noticias/20261218-muere-a-los-23-anos-gold-edition-la-velocista-australiana-que-gano-dos-grupo-1-y</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Galope al Día</news:name>
+        <news:language>es</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-18T13:35:18+01:00</news:publication_date>
+      <news:title>Muere a los 23 años Gold Edition, la velocista australiana que ganó dos Grupo 1 y 17 carreras</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.galopealdia.com/noticias/20261217-palace-pier-cinco-veces-ganador-de-grupo-1-deja-dalham-hall-y-cubrira-en-turquia</loc>
     <news:news>
       <news:publication>
@@ -10,17 +21,6 @@
       </news:publication>
       <news:publication_date>2026-12-17T13:39:03+01:00</news:publication_date>
       <news:title>Palace Pier, cinco veces ganador de Grupo 1, deja Dalham Hall y cubrirá en Turquía con Wise Approach desde 2027</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.galopealdia.com/noticias/20261216-la-venta-sapphire-de-tattersalls-ireland-supera-por-primera-vez-el-millon-de</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Galope al Día</news:name>
-        <news:language>es</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T13:33:40+01:00</news:publication_date>
-      <news:title>La venta Sapphire de Tattersalls Ireland supera por primera vez el millón de euros y bate su récord con un potro de New Bay por 78.000</news:title>
     </news:news>
   </url>
 </urlset>

@@ -2,51 +2,57 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://www.galopealdia.com/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/espana</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/actualidad</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/pronosticos</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/estadistica</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/europa</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/internacional</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/cria</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.galopealdia.com/noticias/20261218-muere-a-los-23-anos-gold-edition-la-velocista-australiana-que-gano-dos-grupo-1-y</loc>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261217-palace-pier-cinco-veces-ganador-de-grupo-1-deja-dalham-hall-y-cubrira-en-turquia</loc>
@@ -56,2287 +62,2287 @@
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261216-la-venta-sapphire-de-tattersalls-ireland-supera-por-primera-vez-el-millon-de</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261215-france-galop-lo-confirma-el-arco-de-triunfo-seguira-cerrado-a-los-castrados-en</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261214-dan-skelton-llega-a-200-ganadores-en-la-temporada-con-un-doblete-en-carlisle-y</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261214-minnie-hauk-y-true-love-se-retiran-tras-hong-kong-las-dos-yeguas-de-aidan-o</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261214-nab-wood-repite-en-carlisle-y-apunta-a-la-final-pertemps-de-cheltenham</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261213-fernando-perez-firma-en-dos-hermanas-el-primer-triplete-de-su-carrera-con-krabi</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261213-little-paradise-gana-la-hong-kong-mile-por-un-cuello-a-helios-express-con-james</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261213-massive-sovereign-gana-la-hong-kong-cup-por-una-cabeza-a-almaqam-y-hong-kong-se</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261213-ka-ying-rising-primer-caballo-que-gana-tres-veces-el-hong-kong-sprint</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261213-numbers-gana-el-hong-kong-vase-y-benvenuto-cellini-cuarto-deja-a-aidan-o-brien</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261213-kyoko-maekawa-primera-mujer-que-entrena-a-un-ganador-de-grado-1-en-japon-con-g-t</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261212-madara-gana-la-december-gold-cup-de-cheltenham-y-frena-el-doblete-de</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261212-el-tribunal-supremo-de-estados-unidos-decidira-si-es-constitucional-la-hisa-la</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261211-aidan-o-brien-da-por-perdido-el-titulo-de-entrenadores-britanico-no-correra-mas</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261211-minnie-hauk-correra-en-la-hong-kong-cup-su-probable-ultima-carrera-y-despues-ira</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261211-hong-kong-mile-my-wish-saldra-por-el-10-el-mismo-cajon-con-el-que-gano-la</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261211-hong-kong-vase-benvenuto-cellini-saldra-por-el-cajon-5-y-puede-dar-a-aidan-o</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261210-el-fin-de-semana-turf-dos-hermanas-el-domingo-y-cuatro-grupo-i-en-hong-kong</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261210-muere-luca-cumani-el-entrenador-de-dos-derbys-de-epsom-y-maestro-de-frankie</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261210-balding-le-da-la-vuelta-a-o-brien-en-la-lucha-por-el-titulo-de-entrenador</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261210-hong-kong-cup-voyage-bubble-saldra-por-el-cajon-13-y-los-dos-de-graffard-por-el</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261210-goffs-cierra-su-venta-de-diciembre-de-obstaculos-con-record-1115-millones-por</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261210-hong-kong-sprint-ka-ying-rising-saldra-por-el-cajon-6-al-lado-de-la-japonesa</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261210-james-mcdonald-gana-por-fin-el-campeonato-internacional-de-jockeys-de-happy</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261209-lulamba-final-demand-y-jagwar-entre-los-19-inscritos-que-siguen-en-el-king</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261209-arqana-cierra-su-venta-de-diciembre-con-537-millones-y-un-record-de-35-millones</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261209-france-galop-da-marcha-atras-los-castrados-no-podran-correr-el-arco-de-triunfo</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261209-billy-loughnane-gana-su-carrera-numero-270-del-ano-y-bate-el-record-de-sir</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261209-dpd-sera-el-primer-patrocinador-que-de-nombre-al-festival-de-cheltenham-desde</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261209-un-hermano-de-douvan-y-jonbon-bate-el-record-mundial-de-un-potro-de-obstaculos</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261209-galileo-del-derby-de-2001-a-doce-titulos-de-campeon-de-sementales-en-coolmore</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261209-walk-in-the-park-arrasa-en-la-venta-de-diciembre-de-goffs-suyos-los-cuatro</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261208-pronostico-la-zarzuela-martes-8-de-diciembre-cachopo-favorito-en-el-premio-1</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261207-lulamba-gana-el-peterborough-chase-y-henderson-contempla-el-king-george</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261207-mikki-fight-bate-por-una-cabeza-a-wilson-tesoro-en-la-champions-cup</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261201-muere-a-los-95-anos-neville-begg-entrenador-de-emancipation-y-miembro-del-salon</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261201-ryan-moore-mejor-jockey-del-mundo-por-quinta-vez-un-record-en-el-premio-longines</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261130-ascot-repartira-un-record-de-2155-millones-de-libras-en-2027-y-la-queen-anne</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261130-come-walk-with-me-da-la-sorpresa-en-la-drinmore-de-fairyhouse-y-regala-a-eddie</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261129-master-carth-gana-el-gladiateur-y-silent-faith-arrasa-en-el-veil-picard-en-el</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261129-ombudsman-se-despide-con-la-japan-cup-y-vuelve-a-batir-a-calandagan-en-tokio</loc>
-    <lastmod>2026-11-29</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261129-wodhooh-gana-la-hatton-s-grace-hurdle-de-fairyhouse-y-teahupoo-se-queda-sin-su</loc>
-    <lastmod>2026-11-29</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261128-wendigo-gana-la-coral-gold-cup-de-newbury-y-jamie-snowden-ya-piensa-en-el-grand</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261128-alexei-gana-por-una-nariz-la-fighting-fifth-hurdle-de-newcastle-ante</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261128-bracket-buster-gana-la-clark-stakes-de-churchill-downs-y-leading-change-ganador</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261127-soldier-reeves-gana-la-long-distance-hurdle-de-newbury-en-su-estreno-sobre-tres</loc>
-    <lastmod>2026-11-27</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261127-teahupoo-busca-en-fairyhouse-una-cuarta-hatton-s-grace-que-nadie-ha-ganado-nunca</loc>
-    <lastmod>2026-11-27</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261126-panic-attack-busca-en-newbury-el-primer-doblete-en-la-coral-gold-cup-desde-arkle</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261126-ombudsman-saldra-por-el-8-y-calandagan-por-el-9-en-la-japan-cup-del-domingo-en</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261126-constitution-hill-cuarto-en-el-floodlit-stakes-de-kempton-henderson-le-da</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261126-jonjo-o-neill-jr-montara-a-alexei-en-una-fighting-fifth-hurdle-de-seis-en-la-que</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261126-la-sequia-obliga-a-cheltenham-a-correr-su-reunion-de-navidad-en-el-old-course-y</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261126-muere-zarak-ganador-del-grand-prix-de-saint-cloud-y-uno-de-los-grandes</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261126-ka-ying-rising-encabeza-los-18-ganadores-de-grupo-1-seleccionados-para-las</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261126-la-bha-hace-definitivas-desde-el-30-de-noviembre-las-nuevas-salidas-de-las</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261126-muere-a-los-99-anos-pierre-peb-bellocq-el-caricaturista-del-turf-que-pinto-el</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261124-tattersalls-bate-en-newmarket-por-tercer-ano-seguido-su-record-anual-de</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261123-cinco-sementales-se-exhibiran-en-el-museo-de-newmarket-durante-las-ventas-de</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261123-mydaddypaddy-parte-como-favorito-a-13-8-en-la-fighting-fifth-hurdle</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261123-nicky-richards-ante-el-panel-disciplinario-por-el-positivo-de-jehol-de-thaix-en</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261123-siete-profesionales-del-galope-frances-premiados-en-parislongchamp</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261122-pronostico-la-zarzuela-domingo-22-de-noviembre-king-kaid-ire-favorito-en-el</loc>
-    <lastmod>2026-11-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261122-blow-your-wad-y-freddie-mitchell-se-imponen-en-la-ladbrokes-1965-chase-de-ascot</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261122-dragon-force-conquista-el-antonio-blasco-ultimo-gran-premio-del-ano</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261122-erdenali-se-convierte-en-el-primer-caballo-criado-fuera-de-japon-en-ganar-el</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261122-pronostico-la-zarzuela-domingo-22-de-noviembre-dragon-force-ire-favorito-en-el</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261121-ace-impact-bajara-a-25-000-eur-en-2027-y-charles-darwin-debutara-como-semental-a</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261121-alexei-llega-a-newcastle-sin-jockey-tizzard-aun-no-sabe-quien-lo-montara-en-la</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261121-constitution-hill-vuelve-a-kempton-park-con-oisin-murphy-en-la-silla</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261121-grey-dawning-repite-en-la-betfair-chase-tras-un-pulso-con-jagwar-en-haydock</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261121-grey-dawning-repite-triunfo-en-la-betfair-chase-de-haydock-park</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261121-kingofthefrontier-conquista-la-newton-novices-hurdle-y-apunta-a-aintree</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261121-wincanton-y-catterick-cambian-de-fecha-para-que-el-turf-despida-a-tom-o-brien</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261121-deterministic-aplaza-su-carrera-de-semental-y-volvera-a-entrenar-en-2027</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261121-erdenali-busca-en-kyoto-lo-que-ningun-extranjero-ha-logrado-ganar-el-mile</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261120-dos-hombres-imputados-por-el-robo-de-cinco-trofeos-de-la-melbourne-cup-y-la</loc>
-    <lastmod>2026-11-20</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261120-butterfly-wings-vendida-por-760-000-euros-lidera-la-chicquita-session-de-goffs</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261120-freddie-mitchell-recurre-los-12-dias-de-suspension-por-errar-el-recorrido-en</loc>
-    <lastmod>2026-11-20</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261120-lulamba-se-cae-de-la-ladbrokes-1965-chase-por-el-piso-rapido-de-ascot</loc>
-    <lastmod>2026-11-20</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261120-paul-nicholls-supera-a-martin-pipe-3-931-ganadores-en-national-hunt-britanico</loc>
-    <lastmod>2026-11-20</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261120-skelton-aparca-a-the-new-lion-y-apuesta-solo-por-mydaddypaddy-en-la-fighting</loc>
-    <lastmod>2026-11-20</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261120-suspension-de-63-dias-para-david-allan-e-inhabilitacion-de-dos-anos-para-graham</loc>
-    <lastmod>2026-11-20</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261120-hokkaido-jiel-prepara-en-vincennes-el-asalto-del-invierno-con-dersoir</loc>
-    <lastmod>2026-11-20</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261119-diamond-street-arranca-con-buen-pie-en-las-vallas-de-ffos-las</loc>
-    <lastmod>2026-11-19</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261119-el-calendario-britanico-de-carreras-atado-de-manos-por-la-propiedad-de-los</loc>
-    <lastmod>2026-11-19</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261119-france-galop-abre-el-19-de-noviembre-la-renovacion-de-las-brochures-de-2027</loc>
-    <lastmod>2026-11-19</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261118-la-zarzuela-publica-el-acta-de-comisarios-del-retraso-de-dos-horas-del-domingo</loc>
-    <lastmod>2026-11-18</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261118-de-bromhead-busca-en-haydock-lo-que-willie-mullins-aun-no-ha-salido-a-buscar</loc>
-    <lastmod>2026-11-18</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261118-frances-ethel-ganadora-de-la-south-african-oaks-se-suma-al-catalogo-de-diciembre</loc>
-    <lastmod>2026-11-18</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261118-henderson-ya-tiene-plan-para-lulamba-la-john-francome-a-la-vista</loc>
-    <lastmod>2026-11-18</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261118-rimell-no-escolarizaba-tras-una-caida-hoy-los-grandes-preparadores-saltan-en</loc>
-    <lastmod>2026-11-18</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261118-tattersalls-anade-cuatro-comodines-a-su-venta-de-yeguas-de-diciembre</loc>
-    <lastmod>2026-11-18</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261117-bossman-jack-debuta-en-vallas-con-victoria-y-el-12-1-para-el-brown-advisory</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261117-nico-de-boinville-escoltado-en-plumpton-tras-una-amenaza-recibida-por-el-jockey</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261117-noel-meade-lleva-a-affordale-fury-a-la-betfair-chase-de-haydock-park</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261117-david-flood-comparece-ante-el-panel-disciplinario-de-la-bha-por-un-incidente-en</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261117-sounds-like-a-plan-apunta-al-man-o-war-con-la-distancia-como-gran-incognita</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261116-un-sioux-nation-de-130-000-euros-encabeza-la-primera-jornada-de-potros-en-goffs</loc>
-    <lastmod>2026-11-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261115-jaime-gelabert-firma-el-doblete-en-las-copas-de-criadores-con-albatros-y-pretty</loc>
-    <lastmod>2026-11-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261115-resultados-de-la-zarzuela-15-11-pretty-rose-fr-a-gana-la-copa-de-criadores-y-j</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261115-kingland-se-exhibe-en-la-recta-de-auteuil-y-gana-el-grand-prix-d-automne</loc>
-    <lastmod>2026-11-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261115-brad-barows-gana-en-kyoto-el-daily-hai-nisai-stakes-y-suma-su-tercera-victoria</loc>
-    <lastmod>2026-11-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261115-pink-venom-gana-en-belmont-su-primera-stewart-manor-stakes</loc>
-    <lastmod>2026-11-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261115-pronostico-la-zarzuela-domingo-15-de-noviembre-animo-lola-favorita-en-la-copa-de</loc>
-    <lastmod>2026-11-10</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261114-meetmebythesea-da-a-jp-mcmanus-su-primera-paddy-power-gold-cup-en-cheltenham</loc>
-    <lastmod>2026-11-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261114-strong-leader-galopara-en-newbury-antes-de-buscar-de-nuevo-la-coral-long</loc>
-    <lastmod>2026-11-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261114-juryoku-pierrot-busca-en-kyoto-su-segundo-grupo-i-del-ano-ante-17-rivales</loc>
-    <lastmod>2026-11-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261114-royal-champion-repite-en-el-bahrain-international-trophy-ya-grupo-1-con-clifford</loc>
-    <lastmod>2026-11-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261113-nueve-yeguas-se-citan-en-la-milla-del-gran-premio-85-o-aniversario-de-la</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261113-auteuil-reune-cuatro-grupos-1-en-una-sola-tarde-de-obstaculos</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261112-france-galop-abre-al-publico-su-boletin-une-semaine-au-galop-ya-en-el-numero-384</loc>
-    <lastmod>2026-11-12</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261112-ballylinch-mantiene-a-lope-de-vega-en-200-000-eur-y-multiplica-por-24-la-tarifa</loc>
-    <lastmod>2026-11-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261112-coolmore-sube-a-no-nay-never-a-120-000-euros-y-anade-a-gstaad-y-puerto-rico</loc>
-    <lastmod>2026-11-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261111-jonathan-plouganou-vuelve-a-auteuil-cinco-anos-despues-y-lo-hace-en-dos-grupo-i</loc>
-    <lastmod>2026-11-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261111-inflect-rompe-su-maiden-en-belmont-park-con-5-1-4-cuerpos-de-ventaja</loc>
-    <lastmod>2026-11-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261109-lake-forest-viajara-a-hong-kong-para-buscar-su-primer-grupo-1-en-la-longines</loc>
-    <lastmod>2026-11-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261108-rojiblanco-remonta-a-imagine-y-se-lleva-el-gran-premio-roman-martin-en-la</loc>
-    <lastmod>2026-11-08</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261108-pronostico-la-zarzuela-domingo-8-de-noviembre-majestad-ire-favorito-en-el-gran</loc>
-    <lastmod>2026-11-03</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261108-sun-goddess-una-ballydoyle-atipica-su-pedigri-explica-una-campana-de-nueve</loc>
-    <lastmod>2026-11-08</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261107-alexei-gana-el-primer-molyneux-hurdle-de-aintree-y-taurus-bay-brilla-en-su-debut</loc>
-    <lastmod>2026-11-07</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261107-blue-diamond-paga-750-000-dolares-por-hot-mash-tope-del-cuarto-dia-en-keeneland</loc>
-    <lastmod>2026-11-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261107-newgrange-cinco-veces-ganador-de-graded-stakes-sera-semental-en-nueva-york</loc>
-    <lastmod>2026-11-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261106-consent-viaja-a-munich-para-buscar-su-primer-triunfo-del-ano-en-el-grosser</loc>
-    <lastmod>2026-11-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261106-kappa-jy-pyke-2-9-gana-el-clonmel-oil-chase-sin-il-etait-temps</loc>
-    <lastmod>2026-11-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261106-old-park-star-esquiva-carlisle-y-henderson-baraja-cheltenham-o-ffos-las-para-su</loc>
-    <lastmod>2026-11-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261106-cherie-devaux-entra-en-el-national-cowgirl-hall-of-fame-tras-su-derby-y-su</loc>
-    <lastmod>2026-11-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261106-saffie-osborne-encadena-diez-montas-en-su-debut-de-hong-kong-en-sha-tin</loc>
-    <lastmod>2026-11-06</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261105-belmont-park-y-naas-unen-fuerzas-patrocinio-cruzado-con-el-man-o-war-stakes-como</loc>
-    <lastmod>2026-11-05</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261105-el-retired-racehorse-project-organizacion-benefica-oficial-del-claiming-crown</loc>
-    <lastmod>2026-11-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261105-france-galop-endurece-el-uso-de-la-fusta-en-carreras-de-aficionados-desde-el-15</loc>
-    <lastmod>2026-11-05</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261104-la-zarzuela-abre-el-30-de-diciembre-y-el-3-de-enero-con-cinco-carreras-por</loc>
-    <lastmod>2026-11-04</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261104-majestad-y-rojiblanco-vuelven-a-verse-las-caras-en-el-gran-premio-roman-martin</loc>
-    <lastmod>2026-11-04</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261104-la-goffs-autumn-yearling-sale-cierra-con-subidas-del-16-en-facturacion-y-14-en</loc>
-    <lastmod>2026-11-04</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261103-ciaron-maher-primer-entrenador-que-copa-el-podio-de-la-melbourne-cup-con-point</loc>
-    <lastmod>2026-11-03</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261103-almazann-360-000-euros-para-willie-mullins-en-la-venta-de-goffs</loc>
-    <lastmod>2026-11-03</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261103-goffs-presenta-el-catalogo-del-british-nh-breeders-showcase-de-doncaster</loc>
-    <lastmod>2026-11-03</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261103-grey-dawning-favorito-para-revalidar-la-betfair-chase-entre-19-inscritos</loc>
-    <lastmod>2026-11-03</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261103-hokkaido-jiel-ganador-del-prix-d-amerique-vuelve-en-mons-con-jos-verbeeck</loc>
-    <lastmod>2026-11-03</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261103-una-hija-de-kodi-bear-lidera-la-segunda-jornada-de-la-goffs-autumn-yearling-sale</loc>
-    <lastmod>2026-11-03</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261102-el-fin-de-semana-turf-gran-premio-roman-martin-en-la-zarzuela-y-cierre-plano-en</loc>
-    <lastmod>2026-11-02</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261102-boughey-llega-a-la-melbourne-cup-con-hopewell-rock-tras-su-primer-breeders-cup</loc>
-    <lastmod>2026-11-03</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261102-danon-decile-sale-por-fuera-en-tokyo-y-gana-el-tenno-sho-de-otono-por-2-1-2</loc>
-    <lastmod>2026-11-02</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261101-la-llosa-remonta-al-final-y-gana-el-gran-premio-85-o-aniversario-de-la-zarzuela</loc>
-    <lastmod>2026-11-01</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261101-majestad-gana-el-derby-espanol-y-deja-abierta-la-triple-corona</loc>
-    <lastmod>2026-11-03</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261101-al-aasy-se-retira-a-los-nueve-anos-con-diez-victorias-de-grupo</loc>
-    <lastmod>2026-11-01</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261101-choctaw-nation-gana-el-maiden-del-curragh-y-paddy-harnett-cierra-su-ano-de</loc>
-    <lastmod>2026-11-03</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261101-jamie-snowden-firma-un-doblete-en-los-dos-listed-de-obstaculos-de-carlisle</loc>
-    <lastmod>2026-11-02</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261101-la-breeders-cup-de-keeneland-mueve-1679-millones-un-12-menos-en-las-carreras</loc>
-    <lastmod>2026-11-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261101-pronostico-la-zarzuela-domingo-1-de-noviembre-la-llosa-fr-favorita-en-el-gran</loc>
-    <lastmod>2026-10-27</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261031-el-hipodromo-de-san-sebastian-busca-patrocinadores-para-sus-18-jornadas-de-2027</loc>
-    <lastmod>2026-10-31</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261031-nolimit-abre-el-festival-de-down-royal-con-victoria-para-gordon-elliott</loc>
-    <lastmod>2026-11-05</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261031-paul-nicholls-a-ocho-victorias-del-record-de-martin-pipe-tras-el-doblete-de-ffos</loc>
-    <lastmod>2026-11-05</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261031-docklands-viajara-a-hong-kong-para-dos-carreras-empezando-por-la-jockey-club-cup</loc>
-    <lastmod>2026-11-05</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261031-shin-emperor-hijo-de-siyouni-se-retira-y-sera-semental-en-arrow-stud-en-2027</loc>
-    <lastmod>2026-10-31</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261030-salver-8-1-favorito-entre-las-43-inscripciones-de-la-coral-gold-cup-de-newbury</loc>
-    <lastmod>2026-11-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261030-apple-away-reaparece-en-carlisle-en-el-listed-para-yeguas-del-colin-parker</loc>
-    <lastmod>2026-10-30</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261029-aniol-gana-por-una-cabeza-el-prix-du-vergaly-de-deauville-a-un-precio-largo</loc>
-    <lastmod>2026-10-29</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261029-oisin-murphy-pondra-fin-este-ano-a-su-papel-como-jinete-retenido-por-qatar</loc>
-    <lastmod>2026-10-29</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261029-tyrrhenian-thunder-se-vende-por-600-000-guineas-a-australia-en-tattersalls</loc>
-    <lastmod>2026-11-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261027-meetmebythesea-encabeza-las-apuestas-entre-41-inscritos-para-la-paddy-power-gold</loc>
-    <lastmod>2026-10-29</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261027-aintree-suma-una-jornada-el-6-de-noviembre-tras-las-suspensiones-de-exeter-y</loc>
-    <lastmod>2026-10-29</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261027-coaxed-gana-de-cabeza-a-cola-el-prix-des-reservoirs-y-da-a-baaeed-su-segundo</loc>
-    <lastmod>2026-10-28</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261027-constitution-hill-quinto-en-milan-el-analisis-de-tiempos-le-baja-del-nivel-de</loc>
-    <lastmod>2026-10-29</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261027-dan-skelton-baraja-tres-cartas-para-la-charlie-hall-chase-con-pic-d-orhy-en-su</loc>
-    <lastmod>2026-10-28</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261027-haiti-couleurs-unico-aspirante-britanico-en-la-champion-chase-de-down-royal</loc>
-    <lastmod>2026-11-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261027-idaho-sun-favorito-entre-los-44-inscritos-del-greatwood-hurdle-de-cheltenham</loc>
-    <lastmod>2026-11-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261027-sedgefield-multado-con-6-500-libras-tras-trasladar-a-un-jockey-herido-en-un</loc>
-    <lastmod>2026-11-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261027-tom-goff-releva-a-julian-richmond-watson-al-frente-del-thoroughbred-group</loc>
-    <lastmod>2026-10-29</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261027-amanece-en-keeneland-una-potra-alazana-guia-a-vicki-gibbins-hasta-la-pista-de</loc>
-    <lastmod>2026-10-29</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261027-gimme-a-nother-la-sexta-sudafricana-que-graham-motion-lleva-a-la-breeders-cup</loc>
-    <lastmod>2026-10-29</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261027-horsepwr-pone-el-foco-en-la-seguridad-y-el-bienestar-del-caballo-de-carreras</loc>
-    <lastmod>2026-10-29</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261027-juddmonte-y-balding-apartan-a-blue-bolt-del-turf-y-la-mandan-al-filly-and-mare</loc>
-    <lastmod>2026-10-29</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261027-la-bha-anade-dos-jornadas-de-obstaculos-en-plumpton-y-uttoxeter</loc>
-    <lastmod>2026-10-29</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261027-newmarket-el-pueblo-ingles-que-vive-para-el-pura-sangre-desde-carlos-ii</loc>
-    <lastmod>2026-10-28</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261027-sovereignty-y-golden-tempo-abren-el-duelo-del-breeders-cup-classic-de-keeneland</loc>
-    <lastmod>2026-10-29</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261026-el-fin-de-semana-turf-la-zarzuela-la-breeders-cup-en-keeneland-y-el-tenno-sho</loc>
-    <lastmod>2026-10-28</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261026-reina-sioux-gana-de-punta-a-punta-el-gran-criterium-patrocinado-por-mahou</loc>
-    <lastmod>2026-10-26</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261026-i-am-maximus-apunta-a-un-tercer-grand-national-con-la-ruta-del-ano-pasado</loc>
-    <lastmod>2026-10-29</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261026-willie-mullins-traza-el-camino-de-i-am-maximus-hacia-un-tercer-grand-national</loc>
-    <lastmod>2026-10-28</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261026-buckley-sale-en-defensa-de-constitution-hill-que-se-metan-el-cuello-dentro</loc>
-    <lastmod>2026-11-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261026-drumbeat-da-a-aidan-o-brien-su-septimo-criterium-de-saint-cloud</loc>
-    <lastmod>2026-11-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261026-drumbeat-remonta-en-el-criterium-de-saint-cloud-y-ya-se-cotiza-a-12-1-para-el</loc>
-    <lastmod>2026-10-28</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261026-queenstown-manda-de-cabo-a-rabo-en-el-prix-royal-oak-y-da-a-galileo-su-grupo-i</loc>
-    <lastmod>2026-10-26</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261026-sedgefield-multado-con-6-500-libras-por-evacuar-a-un-jockey-en-un-camion-de</loc>
-    <lastmod>2026-11-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261026-stingray-gana-en-solitario-el-premio-del-jockey-club-de-milan-constitution-hill</loc>
-    <lastmod>2026-11-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261026-comanche-brave-ira-a-por-bacio-en-la-breeders-cup-turf-sprint</loc>
-    <lastmod>2026-10-29</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261026-henderson-insiste-en-el-liso-con-constitution-hill-tras-el-5-o-en-san-siro-y</loc>
-    <lastmod>2026-10-28</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261026-j-gelabert-encabeza-el-balance-del-cuarto-trimestre-del-turf-de-espana-con-7</loc>
-    <lastmod>2026-10-29</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261026-la-breeders-cup-cierra-inscripciones-este-lunes-y-sortea-los-cuadros-de</loc>
-    <lastmod>2026-11-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261026-wetherby-abre-la-temporada-grande-de-obstaculos-britanica-con-la-charlie-hall</loc>
-    <lastmod>2026-11-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261025-dan-skelton-llega-al-millon-de-libras-en-premios-mas-rapido-que-nadie-en</loc>
-    <lastmod>2026-11-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261025-game-of-storm-pone-en-juego-su-titulo-en-el-grand-steeple-chase-de-compiegne</loc>
-    <lastmod>2026-11-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261025-classic-q-llega-a-la-breeders-cup-con-tres-grupos-y-una-venta-en-el-horizonte</loc>
-    <lastmod>2026-10-29</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261025-going-to-sky-gana-el-kikuka-sho-y-lovcen-se-queda-sin-la-triple-corona-japonesa</loc>
-    <lastmod>2026-10-29</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261025-pronostico-la-zarzuela-domingo-25-de-octubre-dragon-force-ire-favorito-en-el</loc>
-    <lastmod>2026-10-20</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261025-sierra-leone-y-fierceness-repiten-duelo-en-el-classic-antes-de-pasar-juntos-a</loc>
-    <lastmod>2026-10-25</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261024-doncaster-pesado-de-arriba-abajo-shipbourne-y-shafdar-a-prueba-en-el-barro</loc>
-    <lastmod>2026-10-25</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261024-doncaster-y-saint-cloud-miden-a-los-candidatos-clasicos-de-2027-sobre-terreno</loc>
-    <lastmod>2026-11-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261024-los-skelton-firman-un-doblete-14-1-en-la-segunda-jornada-del-showcase-de</loc>
-    <lastmod>2026-11-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261024-un-bono-de-10-000-libras-premiara-a-los-criadores-de-caballos-de-obstaculos</loc>
-    <lastmod>2026-11-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261024-americathegreat-se-estrena-en-el-grupo-con-la-sands-point-stakes-de-belmont</loc>
-    <lastmod>2026-10-29</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261024-libertango-buscara-en-keeneland-el-primer-breeders-cup-de-george-boughey</loc>
-    <lastmod>2026-11-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261024-magnitude-abre-el-desfile-de-trabajos-en-keeneland-a-una-semana-de-la-breeders</loc>
-    <lastmod>2026-11-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261024-splendora-built-y-las-dos-de-cox-ultiman-en-churchill-el-camino-a-la-breeders</loc>
-    <lastmod>2026-11-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261023-double-major-se-despide-en-el-prix-royal-oak-la-cumbre-de-saint-cloud</loc>
-    <lastmod>2026-10-25</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261023-entrust-hijo-de-enable-y-dubawi-debuta-este-viernes-en-doncaster</loc>
-    <lastmod>2026-10-25</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261023-entrust-primer-hijo-de-enable-en-pista-gana-en-su-debut-en-doncaster-y-ya-es-20</loc>
-    <lastmod>2026-11-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261023-goffs-cierra-el-lunes-las-inscripciones-para-su-showcase-de-nh-en-doncaster</loc>
-    <lastmod>2026-10-23</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261023-goffs-recupera-en-diciembre-su-venta-tingle-creek-de-point-to-pointers-en</loc>
-    <lastmod>2026-10-25</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261023-kingofthefrontier-20-1-y-jpr-one-brillan-en-el-regreso-de-cheltenham</loc>
-    <lastmod>2026-11-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261023-la-bha-traslada-a-newmarket-el-st-simon-stakes-y-el-horris-hill-tras-suspenderse</loc>
-    <lastmod>2026-11-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261023-newbury-suspende-la-jornada-del-viernes-y-deja-en-el-aire-la-del-sabado</loc>
-    <lastmod>2026-11-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261023-255-inscripciones-previas-record-para-la-breeders-cup-de-keeneland</loc>
-    <lastmod>2026-11-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261023-adonius-se-queda-sexto-en-la-also-eligible-de-la-breeders-cup-juvenile-turf</loc>
-    <lastmod>2026-11-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261023-donald-mccain-comparece-el-lunes-ante-el-panel-disciplinario-de-la-bha-por</loc>
-    <lastmod>2026-11-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261023-far-bridge-trabaja-cuatro-furlongs-en-belmont-antes-de-la-breeders-cup-turf</loc>
-    <lastmod>2026-11-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261023-irad-ortiz-jr-se-rompe-el-tobillo-en-keeneland-a-ocho-dias-de-la-breeders-cup</loc>
-    <lastmod>2026-11-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261023-richard-fahey-manda-a-mussab-a-keeneland-es-tan-caliente-como-un-juvenile-sprint</loc>
-    <lastmod>2026-11-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261022-la-zarzuela-fija-47-jornadas-para-2027-y-suma-el-12-de-octubre-al-calendario</loc>
-    <lastmod>2026-10-22</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261022-lasarte-tendra-18-jornadas-en-2027-con-la-copa-de-oro-el-15-de-agosto</loc>
-    <lastmod>2026-10-22</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261022-ombudsman-no-viajara-a-la-breeders-cup-la-japan-cup-sigue-en-el-aire</loc>
-    <lastmod>2026-11-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261022-san-sebastian-fija-18-jornadas-para-2027-con-la-copa-de-oro-el-15-de-agosto</loc>
-    <lastmod>2026-10-23</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261022-aidan-o-brien-busca-su-13-a-futurity-trophy-con-tres-de-los-siete-en-doncaster</loc>
-    <lastmod>2026-11-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261022-auteuil-abre-jueves-de-quinte-con-el-prix-andre-adele-y-ocho-carreras</loc>
-    <lastmod>2026-11-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261022-chattering-classes-deja-de-ser-maiden-en-el-group-3-staffordstown-stud-stakes</loc>
-    <lastmod>2026-11-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261022-cheltenham-declara-72-participantes-para-la-segunda-jornada-del-william-hill</loc>
-    <lastmod>2026-11-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261022-france-galop-permite-las-mantas-de-terapia-en-los-hipodromos-de-galop-los-dias</loc>
-    <lastmod>2026-11-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261022-la-tormenta-austen-deja-a-newbury-sin-reunion-del-viernes-y-pone-en-el-aire-el</loc>
-    <lastmod>2026-11-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261022-toulouse-abre-el-quinte-con-cuatro-nombres-que-merecen-atencion</loc>
-    <lastmod>2026-11-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261022-wilful-gana-el-panoramic-hurdle-en-carlisle-y-apunta-al-fighting-fifth</loc>
-    <lastmod>2026-10-22</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261022-bay-city-roller-sigue-adelante-hacia-la-breeders-cup-turf-de-keeneland</loc>
-    <lastmod>2026-11-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261022-kieren-fox-recurre-ante-el-panel-disciplinario-su-suspension-de-10-dias-en</loc>
-    <lastmod>2026-11-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261022-notable-speech-se-despedira-de-la-pista-en-la-breeders-cup-mile-de-keeneland</loc>
-    <lastmod>2026-11-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261022-record-historico-de-la-breeders-cup-255-preinscripciones-y-79-extranjeros-para</loc>
-    <lastmod>2026-11-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261021-almeraq-tres-grupo-i-en-2026-se-retira-y-sera-semental-en-beech-house-stud</loc>
-    <lastmod>2026-11-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261021-auteuil-se-viste-de-estacion-de-esqui-para-los-48h-de-l-obstacle</loc>
-    <lastmod>2026-10-23</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261021-ben-pauling-llega-a-2026-27-con-94-ganadores-record-de-premios-y-the-jukebox-man</loc>
-    <lastmod>2026-11-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261021-cheltenham-abre-el-william-hill-showcase-con-siete-carreras-y-un-grado-2-de</loc>
-    <lastmod>2026-11-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261021-la-william-hill-showcase-abre-cheltenham-con-22-ganadores-del-festival-en-su</loc>
-    <lastmod>2026-11-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261021-lucio-vero-gana-por-cuerpo-y-medio-los-3-000-metros-del-prix-de-la-societe-des</loc>
-    <lastmod>2026-11-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261021-ralph-fiennes-protagonizara-unbeaten-el-biopic-sobre-sir-henry-cecil-y-frankel</loc>
-    <lastmod>2026-11-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261021-al-riffa-y-my-prospero-refuerzan-la-nomina-de-capital-stud-para-la-cubricion-de</loc>
-    <lastmod>2026-11-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261021-blue-bolt-llega-a-las-preinscripciones-de-la-breeders-cup-con-dos-opciones-en</loc>
-    <lastmod>2026-10-23</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261021-danehill-el-hijo-de-danzig-que-fundo-una-dinastia-global-entre-coolmore-y</loc>
-    <lastmod>2026-11-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261021-flavian-prat-montara-a-libertango-en-la-breeders-cup-en-lugar-de-billy-loughnane</loc>
-    <lastmod>2026-10-21</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261021-la-bha-aplaza-el-arranque-de-fakenham-y-reajusta-el-calendario-de-obstaculos</loc>
-    <lastmod>2026-11-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261021-la-cria-britanica-e-irlandesa-cae-a-11-312-potros-un-24-menos-que-en-2025-con</loc>
-    <lastmod>2026-11-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261020-hukum-deja-japon-y-cubrira-en-overbury-stud-a-partir-de-2027</loc>
-    <lastmod>2026-10-20</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261020-idao-de-tillard-llega-invicto-a-toulouse-e-inexess-bleu-busca-la-revancha</loc>
-    <lastmod>2026-10-20</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261020-marylebone-la-potranca-de-3-millones-de-euros-se-estrena-en-una-maiden-de-great</loc>
-    <lastmod>2026-10-20</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261020-once-caballos-de-o-brien-en-el-futurity-trophy-de-doncaster-con-noble-exhibit-a</loc>
-    <lastmod>2026-10-20</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261020-once-de-diecisiete-aidan-o-brien-copa-el-futurity-trophy-de-doncaster</loc>
-    <lastmod>2026-10-20</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261020-lovcen-busca-en-el-kikuka-sho-la-triple-corona-que-no-gana-nadie-en-japon-desde</loc>
-    <lastmod>2026-10-20</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261019-el-fin-de-semana-turf-gran-criterium-en-la-zarzuela-cox-plate-y-kikuka-sho</loc>
-    <lastmod>2026-10-19</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261019-dan-skelton-suma-cien-ganadores-y-se-acerca-a-los-243-de-martin-pipe</loc>
-    <lastmod>2026-10-19</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261019-el-vertem-futurity-trophy-de-doncaster-cierra-el-sabado-el-calendario-britanico</loc>
-    <lastmod>2026-10-20</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261019-ernst-blofeld-carga-con-el-peso-maximo-en-el-arranque-de-los-all-weather</loc>
-    <lastmod>2026-10-19</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261019-gaelic-warrior-encabeza-las-quinielas-para-la-temporada-de-saltos-2026-27</loc>
-    <lastmod>2026-10-19</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261019-seis-cuerpos-para-come-what-may-hermano-entero-de-desert-crown-en-el-trigo</loc>
-    <lastmod>2026-10-19</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261019-soumillon-se-rinde-ante-ombudsman-pocas-veces-he-visto-una-actuacion-asi</loc>
-    <lastmod>2026-10-19</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261019-step-morning-vuelve-a-parislongchamp-a-defender-su-prix-rieussec</loc>
-    <lastmod>2026-10-19</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261019-wall-street-sigue-invicto-en-el-eyrefield-y-da-a-aidan-o-brien-su-15a-victoria</loc>
-    <lastmod>2026-10-19</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261019-western-fold-resiste-a-fil-dor-por-un-hocico-en-el-american-grand-national</loc>
-    <lastmod>2026-10-19</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261019-forever-young-cierra-en-belmont-su-puesta-a-punto-para-la-breeders-cup</loc>
-    <lastmod>2026-10-19</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261019-hoy-a-las-18-00-cierra-el-plazo-de-pre-entries-para-el-breeders-cup-2026-de</loc>
-    <lastmod>2026-10-20</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261019-j-gelabert-encabeza-el-balance-del-cuarto-trimestre-del-turf-de-espana-con-5</loc>
-    <lastmod>2026-10-19</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261019-la-fasig-tipton-october-sale-abre-esta-tarde-en-lexington-con-un-cuadro-de-1-189</loc>
-    <lastmod>2026-10-20</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261019-malibu-smart-paga-14-1-y-se-lleva-el-dowager-stakes-de-keeneland</loc>
-    <lastmod>2026-10-20</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261019-monroe-walk-aguanta-a-garavogue-por-un-cuello-y-gana-invicta-el-shuka-sho</loc>
-    <lastmod>2026-10-19</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261019-norteamerica-tendra-16-500-potros-en-2027-500-menos-y-un-56-por-debajo-de-hace</loc>
-    <lastmod>2026-10-19</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261019-running-in-time-sale-ultimo-y-gana-por-una-cabeza-su-debut-en-belmont-park</loc>
-    <lastmod>2026-10-19</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261018-majestad-gana-el-memorial-duque-de-toledo-en-el-dia-de-los-campeones-de-la</loc>
-    <lastmod>2026-10-18</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261018-resultados-de-la-zarzuela-18-10-majestad-ire-gana-el-gran-premio-memorial-duque</loc>
-    <lastmod>2026-10-18</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261018-jango-baie-segundo-en-la-gold-cup-se-perdera-la-primera-mitad-de-la-campana-de</loc>
-    <lastmod>2026-10-20</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261018-arabian-queen-y-talmada-las-dos-yeguas-madre-que-reclaman-protagonismo-en-la</loc>
-    <lastmod>2026-10-20</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261018-capability-brown-lleva-a-aidan-o-brien-a-su-17a-killavullan-stakes-en</loc>
-    <lastmod>2026-10-18</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261018-come-what-may-saca-seis-cuerpos-en-el-trigo-stakes-y-alarga-la-racha-de-lordan</loc>
-    <lastmod>2026-10-20</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261018-monroe-walk-mantiene-el-invicto-y-gana-el-shuka-sho-en-su-debut-en-el-grupo-i</loc>
-    <lastmod>2026-10-20</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261018-mount-atlas-un-grupo-i-criado-y-preparado-en-casa-por-los-balding-en-ascot</loc>
-    <lastmod>2026-10-20</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261018-rose-lake-la-frankel-de-500-000-guineas-se-estrena-el-domingo-en-parislongchamp</loc>
-    <lastmod>2026-10-18</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261018-un-cuello-de-revancha-tempted-derrota-a-ka-ying-rising-en-the-everest</loc>
-    <lastmod>2026-10-18</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261018-kingswood-se-lleva-la-150-a-edicion-del-caulfield-cup-en-una-tarde-marcada-por</loc>
-    <lastmod>2026-10-20</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261018-magnitude-y-stradale-marcan-los-mejores-cronos-de-la-manana-en-keeneland-antes</loc>
-    <lastmod>2026-10-18</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261018-movie-night-caza-a-mythical-en-la-recta-y-estrena-su-palmares-en-grupos-en-el</loc>
-    <lastmod>2026-10-20</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261018-pronostico-la-zarzuela-domingo-18-de-octubre-majestad-ire-favorito-en-el-gran</loc>
-    <lastmod>2026-10-13</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261018-tempted-frena-a-ka-ying-rising-en-el-everest-y-da-a-godolphin-su-primer-triunfo</loc>
-    <lastmod>2026-10-18</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261018-un-cuello-y-a-24-1-dr-kapur-sorprende-en-el-perryville-stakes-de-keeneland</loc>
-    <lastmod>2026-10-20</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261017-ombudsman-deja-sin-respuesta-a-calandagan-en-la-champion-stakes-de-ascot</loc>
-    <lastmod>2026-10-17</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261017-almeraq-caza-a-paborus-en-los-ultimos-metros-y-suma-su-tercer-grupo-i-del-ano-en</loc>
-    <lastmod>2026-10-17</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261017-mount-atlas-se-cuela-entre-los-de-ballydoyle-y-gana-la-long-distance-cup-del</loc>
-    <lastmod>2026-10-17</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261017-ombudsman-invierte-el-orden-de-2025-y-deja-a-calandagan-a-tres-cuerpos-y-tres</loc>
-    <lastmod>2026-10-17</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261017-talk-of-new-york-abre-su-cuenta-en-el-grupo-i-con-el-queen-elizabeth-ii-stakes</loc>
-    <lastmod>2026-10-17</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261017-un-hocico-da-a-night-in-vegas-la-two-year-old-conditions-stakes-de-ascot</loc>
-    <lastmod>2026-10-17</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261017-france-galop-prohibe-el-latigo-detras-de-la-cincha-en-las-carreras-de-amateurs</loc>
-    <lastmod>2026-10-17</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261017-metronomique-completa-en-el-prix-orcada-el-camino-al-prix-maurice-gillois-en</loc>
-    <lastmod>2026-10-17</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261017-nevada-remonta-desde-la-cola-y-gana-en-su-debut-en-belmont-park</loc>
-    <lastmod>2026-10-17</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261017-rose-lake-hija-de-frankel-y-sea-la-rosa-debuta-este-domingo-en-parislongchamp</loc>
-    <lastmod>2026-10-17</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261017-yedsit-hazlewood-operado-del-codo-derecho-estara-de-baja-unos-meses</loc>
-    <lastmod>2026-10-17</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261016-drongo-y-mariana-d-id-estrenan-su-palmares-y-dan-un-doblete-a-ramon-avial-en</loc>
-    <lastmod>2026-10-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261016-giro-en-ballydoyle-constitution-river-ira-al-champion-stakes-y-gstaad-se-queda</loc>
-    <lastmod>2026-10-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261016-ascot-afronta-un-champions-day-sin-cabeza-de-cartel</loc>
-    <lastmod>2026-10-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261016-aventure-se-retira-con-dos-grupo-i-y-pasa-a-la-reproduccion-en-el-haras-de-saint</loc>
-    <lastmod>2026-10-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261016-billy-loughnane-campeon-de-jockeys-a-los-20-anos-ha-costado-mucho-trabajo</loc>
-    <lastmod>2026-10-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261016-cheltenham-cancela-el-glenfarclas-cross-country-chase-de-noviembre-por-el</loc>
-    <lastmod>2026-10-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261016-el-lote-de-aga-khan-studs-encabeza-el-catalogo-de-la-autumn-hit-sale-de-goffs</loc>
-    <lastmod>2026-10-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261016-kalpana-busca-en-ascot-su-tercera-fillies-mares-trece-dias-despues-del-arc</loc>
-    <lastmod>2026-10-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261016-la-lluvia-del-viernes-deja-en-bueno-la-pista-de-ascot-para-el-qatar-racing</loc>
-    <lastmod>2026-10-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261016-lapotheose-busca-en-el-prix-du-conseil-de-paris-la-revancha-del-vermeille</loc>
-    <lastmod>2026-10-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261016-ryan-moore-sobre-constitution-river-estara-bien-sobre-diez-furlongs-en-ascot</loc>
-    <lastmod>2026-10-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261016-talk-of-new-york-llega-como-favorito-a-ascot-con-more-thunder-y-zavateri-al</loc>
-    <lastmod>2026-10-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261016-taranga-medio-hermana-de-tarnawa-y-tahiyra-se-estrena-este-sabado-en</loc>
-    <lastmod>2026-10-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261016-ka-ying-rising-vuelve-a-randwick-a-por-su-segundo-everest-y-su-22-a-victoria</loc>
-    <lastmod>2026-10-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261015-calandagan-defiende-en-ascot-las-champion-stakes-que-gano-esperando-atras</loc>
-    <lastmod>2026-10-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261015-aidan-o-brien-llega-a-ascot-con-el-noveno-titulo-britanico-en-juego-y-balding-al</loc>
-    <lastmod>2026-10-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261015-cuatro-toques-y-solo-por-delante-de-la-cincha-francia-acota-la-fusta-de-los</loc>
-    <lastmod>2026-10-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261015-diez-dias-de-suspension-a-kieren-fox-por-no-rematar-su-monta-en-wolverhampton</loc>
-    <lastmod>2026-10-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261015-goliath-du-rheu-favorito-del-prix-heros-xii-antes-del-grand-steeple-de-otono-en</loc>
-    <lastmod>2026-10-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261015-whitewinewednesday-y-doagh-comparten-el-precio-mas-alto-de-la-goffsgo-october</loc>
-    <lastmod>2026-10-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261015-disco-time-rompe-su-racha-negativa-en-belmont-con-3-3-4-cuerpos-de-ventaja</loc>
-    <lastmod>2026-10-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261015-echo-town-continuara-su-carrera-de-semental-en-iran</loc>
-    <lastmod>2026-10-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261015-ian-power-recurre-la-suspension-de-diez-dias-por-su-monta-de-rose-warrior-en</loc>
-    <lastmod>2026-10-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261015-nyquist-encabeza-el-roster-2027-de-darley-a-225-000-dolares</loc>
-    <lastmod>2026-10-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261014-green-falcon-gana-la-colwick-cup-y-completa-el-doblete-de-saffie-osborne-en</loc>
-    <lastmod>2026-10-14</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261014-into-mischief-el-septimo-titulo-consecutivo-de-lider-general-sire-en</loc>
-    <lastmod>2026-10-14</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261014-mindframe-encabeza-el-roster-2027-de-claiborne-farm-con-una-monta-de-40-000</loc>
-    <lastmod>2026-10-14</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261014-oxbow-ganador-del-preakness-de-2013-se-traslada-a-breakway-farm-indiana-por-2</loc>
-    <lastmod>2026-10-14</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261014-un-potro-de-lope-de-vega-lidera-el-martes-de-tattersalls-book-2-por-650-000</loc>
-    <lastmod>2026-10-14</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261013-cinco-grupo-i-y-un-debate-puede-ascot-medirse-ya-con-el-fin-de-semana-del-arc</loc>
-    <lastmod>2026-10-13</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261013-goffs-publica-el-catalogo-de-su-subasta-goffsgo-de-octubre</loc>
-    <lastmod>2026-10-13</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261013-haggas-respalda-a-andrew-balding-en-su-pulso-por-el-titulo-ante-aidan-o-brien</loc>
-    <lastmod>2026-10-13</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261013-hyperion-el-pequeno-caballo-de-lord-derby-que-firmo-el-doble-clasico-de-1933</loc>
-    <lastmod>2026-10-13</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261013-kind-of-blue-vuelve-a-ascot-con-los-pies-en-el-suelo-frente-a-almeraq</loc>
-    <lastmod>2026-10-13</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261013-la-bha-reparte-las-16-jornadas-de-chelmsford-city-entre-jockey-club-racecourses</loc>
-    <lastmod>2026-10-13</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261013-rayif-llega-a-la-queen-elizabeth-ii-stakes-sin-correr-desde-el-jacques-le-marois</loc>
-    <lastmod>2026-10-13</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261013-gordon-elliott-vuelve-a-far-hills-para-defender-el-american-grand-national-con</loc>
-    <lastmod>2026-10-13</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261013-el-cajon-11-no-inquieta-a-david-hayes-ka-ying-rising-defiende-titulo-en-the</loc>
-    <lastmod>2026-10-13</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261013-ocho-anos-de-inhabilitacion-y-5-000-libras-de-multa-para-el-entrenador-maurice</loc>
-    <lastmod>2026-10-13</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261013-time-to-dazzle-repite-en-el-franklin-stakes-de-keeneland-por-un-hocico</loc>
-    <lastmod>2026-10-13</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261012-alexei-adelanta-su-vuelta-molyneux-hurdle-de-aintree-el-7-de-noviembre</loc>
-    <lastmod>2026-10-12</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261012-una-cabeza-corta-da-a-princess-child-el-garnet-stakes-de-naas-y-un-triplete-a</loc>
-    <lastmod>2026-10-12</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261012-el-everest-de-randwick-vuelve-el-sabado-con-20-millones-de-dolares-australianos</loc>
-    <lastmod>2026-10-12</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261012-la-bha-multa-a-william-mullins-y-descalifica-a-final-demand-por-mepivacaina</loc>
-    <lastmod>2026-10-12</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261011-skytree-se-impone-en-el-gran-premio-de-la-hispanidad-en-la-zarzuela</loc>
-    <lastmod>2026-10-13</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261011-pronostico-la-zarzuela-domingo-11-de-octubre-witiza-favorito-en-el-gran-premio</loc>
-    <lastmod>2026-10-07</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261010-160-escolares-de-newmarket-pasan-una-semana-dentro-de-la-industria-del-turf-de</loc>
-    <lastmod>2026-10-10</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261010-alphonse-le-grande-repite-en-el-cesarewitch-de-newmarket-arrancando-la-victoria</loc>
-    <lastmod>2026-10-10</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261010-darkness-falls-gana-el-dewhurst-y-abre-el-sueno-de-la-triple-corona-para-2027</loc>
-    <lastmod>2026-10-10</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261010-darkness-falls-resiste-a-desert-castle-en-el-dewhurst-y-despierta-el-sueno-de-la</loc>
-    <lastmod>2026-10-10</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261010-lola-de-valence-da-la-sorpresa-a-40-1-en-el-oh-so-sharp-stakes-de-newmarket</loc>
-    <lastmod>2026-10-10</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261010-mathieu-mottier-maestro-vrie-puede-estar-entre-los-tres-primeros-en-la-final-de</loc>
-    <lastmod>2026-10-10</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261010-musical-times-sale-del-trafico-y-gana-la-fillies-mile-g1-por-un-cuerpo</loc>
-    <lastmod>2026-10-10</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261010-nakila-sun-sale-en-cabeza-y-ya-no-la-suelta-en-la-british-ebf-final-de-york</loc>
-    <lastmod>2026-10-10</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261010-ninja-de-l-envol-estrena-la-cuerda-a-derechas-en-el-saint-leger-des-trotteurs-de</loc>
-    <lastmod>2026-10-10</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261010-rock-montreal-caza-a-sergei-diaghilev-en-los-ultimos-50-metros-del-emirates</loc>
-    <lastmod>2026-10-10</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261010-cavalli-de-flightline-caza-a-ferrous-en-la-raya-y-gana-a-la-primera-en-keeneland</loc>
-    <lastmod>2026-10-10</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261010-nueva-york-sube-a-3-a-1-el-tope-entre-premio-y-precio-en-las-carreras-de</loc>
-    <lastmod>2026-10-10</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261009-calandagan-vuelve-a-ascot-para-defender-el-champion-stakes-con-soumillon-en-la</loc>
-    <lastmod>2026-10-09</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261009-dos-de-o-brien-y-dos-de-appleby-el-dewhurst-de-newmarket-enfrenta-a-darkness</loc>
-    <lastmod>2026-10-09</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261009-huron-bleu-y-alice-s-saga-exponen-su-imbatibilidad-en-auteuil-antes-de-las-48-h</loc>
-    <lastmod>2026-10-09</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261009-jetara-ganadora-de-grado-2-saldra-a-subasta-en-la-venta-de-diciembre-de-goffs</loc>
-    <lastmod>2026-10-09</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261009-la-december-foal-sale-de-tattersalls-presenta-catalogo-con-1-000-lotes</loc>
-    <lastmod>2026-10-09</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261009-musical-times-sale-del-trafico-y-conquista-el-bet365-fillies-mile-en-newmarket</loc>
-    <lastmod>2026-10-09</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261009-sharadd-regresa-en-york-con-seis-libras-de-penalizacion-tras-su-debut-ganador</loc>
-    <lastmod>2026-10-09</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261009-outfielder-remonta-ocho-cuerpos-en-la-recta-y-caza-a-throckmorton-en-keeneland</loc>
-    <lastmod>2026-10-09</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261009-turf-paradise-afronta-su-temporada-sin-director-ni-veterinario-y-con-182-000</loc>
-    <lastmod>2026-10-09</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261008-san-sebastian-echa-el-cierre-a-2026-con-91-carreras-y-su-mejor-entrada-en-anos</loc>
-    <lastmod>2026-10-08</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261008-racingclub-com-patrocinara-dos-carreras-en-la-jornada-de-la-haldon-gold-cup-en</loc>
-    <lastmod>2026-10-08</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261008-al-hamaad-y-jolivette-frente-a-frente-en-la-recta-del-criterium-de-maisons</loc>
-    <lastmod>2026-10-08</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261008-ed-bethell-busca-su-segundo-grupo-1-con-rogue-passion-en-la-fillies-mile</loc>
-    <lastmod>2026-10-08</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261008-jean-philippe-bresler-jinete-de-trabajo-de-daryz-verlo-ganar-es-una-explosion-de</loc>
-    <lastmod>2026-10-08</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261008-la-falta-de-lluvia-deja-a-kempton-sin-su-primera-jornada-de-obstaculos</loc>
-    <lastmod>2026-10-08</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261008-un-potro-de-night-of-thunder-cierra-el-book-1-de-tattersalls-por-22-millones</loc>
-    <lastmod>2026-10-08</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261008-yamana-favorita-de-15-millones-de-guineas-se-queda-en-la-septima-plaza-de</loc>
-    <lastmod>2026-10-08</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261008-curlin-volvera-a-cubrir-en-2027-en-hill-n-dale-tras-dejar-prenadas-a-dos-yeguas</loc>
-    <lastmod>2026-10-08</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261008-el-gotham-pasa-a-nueve-furlongs-en-el-invierno-de-belmont-park</loc>
-    <lastmod>2026-10-08</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261008-sandman-ganador-del-arkansas-derby-se-retira-y-cubrira-en-rockridge-por-10-000</loc>
-    <lastmod>2026-10-08</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261008-silver-ratio-gana-el-japan-dirt-classic-por-un-cuerpo-y-deja-sin-triple-corona-a</loc>
-    <lastmod>2026-10-08</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261007-ocho-potrancas-declaradas-para-la-fillies-mile-del-future-champions-friday</loc>
-    <lastmod>2026-10-07</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261007-irlanda-sube-un-3-el-dinero-publico-para-el-turf-y-mantiene-el-impuesto-de</loc>
-    <lastmod>2026-10-07</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261007-justify-de-la-triple-corona-a-padre-de-city-of-troy-y-scandinavia</loc>
-    <lastmod>2026-10-07</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261007-la-cria-espanola-brilla-fuera-roncal-firma-un-2o-en-dax</loc>
-    <lastmod>2026-10-07</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -2348,7 +2354,7 @@
   </url>
   <url>
     <loc>https://www.galopealdia.com/noticias/20261006-46-millones-por-un-hijo-de-night-of-thunder-godolphin-manda-en-la-book-one-de</loc>
-    <lastmod>2026-10-07</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -6542,37 +6548,37 @@
   </url>
   <url>
     <loc>https://www.galopealdia.com/calendario/galope</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/calendario/obstaculos_turf</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/estadisticas/caballos/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/estadisticas/jinetes/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/estadisticas/preparadores/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://www.galopealdia.com/estadisticas/propietarios/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>
