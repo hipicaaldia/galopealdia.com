@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.galopealdia.com/noticias/20261219-wade-out-da-la-sorpresa-a-25-1-en-el-long-walk-hurdle-de-ascot-con-gavin-sheehan</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Galope al Día</news:name>
+        <news:language>es</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-19T21:35:23+01:00</news:publication_date>
+      <news:title>Wade Out da la sorpresa a 25-1 en el Long Walk Hurdle de Ascot con Gavin Sheehan</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.galopealdia.com/noticias/20261218-muere-a-los-23-anos-gold-edition-la-velocista-australiana-que-gano-dos-grupo-1-y</loc>
     <news:news>
       <news:publication>
@@ -21,17 +32,6 @@
       </news:publication>
       <news:publication_date>2026-12-18T21:34:27+01:00</news:publication_date>
       <news:title>Muere a los 75 años Craig Perret, el jockey del Salón de la Fama que ganó el Derby de Kentucky con Unbridled</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.galopealdia.com/noticias/20261217-palace-pier-cinco-veces-ganador-de-grupo-1-deja-dalham-hall-y-cubrira-en-turquia</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Galope al Día</news:name>
-        <news:language>es</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-17T13:39:03+01:00</news:publication_date>
-      <news:title>Palace Pier, cinco veces ganador de Grupo 1, deja Dalham Hall y cubrirá en Turquía con Wise Approach desde 2027</news:title>
     </news:news>
   </url>
 </urlset>
