@@ -24,6 +24,17 @@
     </news:news>
   </url>
   <url>
+    <loc>https://www.galopealdia.com/noticias/20261221-el-preakness-stakes-sube-a-3-millones-de-dolares-en-2027-y-ofrece-otro-millon-al</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Galope al Día</news:name>
+        <news:language>es</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T21:36:16+01:00</news:publication_date>
+      <news:title>El Preakness Stakes sube a 3 millones de dólares en 2027 y ofrece otro millón al ganador del Derby de Kentucky si repite</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.galopealdia.com/noticias/20261220-sehzade-gana-el-asahi-hai-futurity-en-hanshin-y-da-a-silver-state-su-primer</loc>
     <news:news>
       <news:publication>
@@ -32,17 +43,6 @@
       </news:publication>
       <news:publication_date>2026-12-20T13:35:41+01:00</news:publication_date>
       <news:title>Sehzade gana el Asahi Hai Futurity en Hanshin y da a Silver State su primer Grado 1</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.galopealdia.com/noticias/20261219-wade-out-da-la-sorpresa-a-25-1-en-el-long-walk-hurdle-de-ascot-con-gavin-sheehan</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Galope al Día</news:name>
-        <news:language>es</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-19T21:35:23+01:00</news:publication_date>
-      <news:title>Wade Out da la sorpresa a 25-1 en el Long Walk Hurdle de Ascot con Gavin Sheehan</news:title>
     </news:news>
   </url>
 </urlset>
