@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.galopealdia.com/noticias/20261222-billy-loughnane-suma-290-ganadores-y-bate-el-record-de-tony-mccoy-en-una</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Galope al Día</news:name>
+        <news:language>es</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-22T21:45:27+01:00</news:publication_date>
+      <news:title>Billy Loughnane suma 290 ganadores y bate el récord de Tony McCoy en una temporada británica, vigente desde 2002</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.galopealdia.com/noticias/20261222-goffs-supera-los-232-millones-de-euros-en-2026-nueve-mas-que-en-2025</loc>
     <news:news>
       <news:publication>
@@ -98,17 +109,6 @@
       </news:publication>
       <news:publication_date>2026-12-21T21:36:16+01:00</news:publication_date>
       <news:title>El Preakness Stakes sube a 3 millones de dólares en 2027 y ofrece otro millón al ganador del Derby de Kentucky si repite</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.galopealdia.com/noticias/20261220-sehzade-gana-el-asahi-hai-futurity-en-hanshin-y-da-a-silver-state-su-primer</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Galope al Día</news:name>
-        <news:language>es</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-20T13:35:41+01:00</news:publication_date>
-      <news:title>Sehzade gana el Asahi Hai Futurity en Hanshin y da a Silver State su primer Grado 1</news:title>
     </news:news>
   </url>
 </urlset>
