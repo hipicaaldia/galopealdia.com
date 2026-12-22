@@ -46,6 +46,28 @@
     </news:news>
   </url>
   <url>
+    <loc>https://www.galopealdia.com/noticias/20261222-richard-fahey-deja-de-entrenar-tras-33-anos-3-597-ganadores-y-13-grupo-1-y-cede</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Galope al Día</news:name>
+        <news:language>es</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-22T13:34:27+01:00</news:publication_date>
+      <news:title>Richard Fahey deja de entrenar tras 33 años, 3.597 ganadores y 13 Grupo 1, y cede la cuadra a su hijo Peter</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.galopealdia.com/noticias/20261222-brad-cox-evita-seis-meses-de-suspension-por-el-positivo-de-life-of-joy-que</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Galope al Día</news:name>
+        <news:language>es</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-22T13:34:26+01:00</news:publication_date>
+      <news:title>Brad Cox evita seis meses de suspensión por el positivo de Life of Joy, que pierde el Fair Grounds Oaks</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.galopealdia.com/noticias/20261221-el-fin-de-semana-turf-dos-hermanas-y-el-arima-kinen-con-tres-grupos-en-japon</loc>
     <news:news>
       <news:publication>
