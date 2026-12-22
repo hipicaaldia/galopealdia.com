@@ -2,6 +2,50 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.galopealdia.com/noticias/20261222-goffs-supera-los-232-millones-de-euros-en-2026-nueve-mas-que-en-2025</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Galope al Día</news:name>
+        <news:language>es</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-22T03:35:05+01:00</news:publication_date>
+      <news:title>Goffs supera los 232 millones de euros en 2026, nueve más que en 2025</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.galopealdia.com/noticias/20261222-enchanted-lily-media-hermana-de-old-persian-se-presenta-en-wolverhampton</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Galope al Día</news:name>
+        <news:language>es</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-22T03:35:04+01:00</news:publication_date>
+      <news:title>Enchanted Lily, media hermana de Old Persian, se presenta en Wolverhampton</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.galopealdia.com/noticias/20261222-jagwar-busca-en-kempton-el-primer-king-george-para-jp-mcmanus</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Galope al Día</news:name>
+        <news:language>es</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-22T03:35:04+01:00</news:publication_date>
+      <news:title>Jagwar busca en Kempton el primer King George para JP McManus</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.galopealdia.com/noticias/20261222-kincsem-la-yegua-hungara-que-corrio-54-veces-y-nunca-perdio</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Galope al Día</news:name>
+        <news:language>es</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-22T03:35:04+01:00</news:publication_date>
+      <news:title>Kincsem, la yegua húngara que corrió 54 veces y nunca perdió</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.galopealdia.com/noticias/20261221-el-fin-de-semana-turf-dos-hermanas-y-el-arima-kinen-con-tres-grupos-en-japon</loc>
     <news:news>
       <news:publication>
