@@ -13,6 +13,17 @@
     </news:news>
   </url>
   <url>
+    <loc>https://www.galopealdia.com/noticias/20261223-la-cox-plate-de-cosmic-crusader-momento-del-ano-del-world-pool-su-mozo-estuvo-18</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Galope al Día</news:name>
+        <news:language>es</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T21:35:22+01:00</news:publication_date>
+      <news:title>La Cox Plate de Cosmic Crusader, momento del año del World Pool: su mozo estuvo 18 días en coma en febrero</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.galopealdia.com/noticias/20261222-billy-loughnane-suma-290-ganadores-y-bate-el-record-de-tony-mccoy-en-una</loc>
     <news:news>
       <news:publication>
@@ -87,17 +98,6 @@
       </news:publication>
       <news:publication_date>2026-12-22T13:34:26+01:00</news:publication_date>
       <news:title>Brad Cox evita seis meses de suspensión por el positivo de Life of Joy, que pierde el Fair Grounds Oaks</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.galopealdia.com/noticias/20261221-kitzbuhel-lulamba-y-jagwar-entre-los-nueve-confirmados-para-el-king-george-vi</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Galope al Día</news:name>
-        <news:language>es</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-21T13:35:10+01:00</news:publication_date>
-      <news:title>Kitzbuhel, Lulamba y Jagwar, entre los nueve confirmados para el King George VI Chase de Kempton</news:title>
     </news:news>
   </url>
   <url>
