@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.galopealdia.com/noticias/20261223-el-king-george-vi-chase-sale-con-nueve-declarados-lulamba-busca-un-triunfo-que</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Galope al Día</news:name>
+        <news:language>es</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T13:33:53+01:00</news:publication_date>
+      <news:title>El King George VI Chase sale con nueve declarados: Lulamba busca un triunfo que no logra un cinco años desde 1950</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.galopealdia.com/noticias/20261222-billy-loughnane-suma-290-ganadores-y-bate-el-record-de-tony-mccoy-en-una</loc>
     <news:news>
       <news:publication>
@@ -76,17 +87,6 @@
       </news:publication>
       <news:publication_date>2026-12-22T13:34:26+01:00</news:publication_date>
       <news:title>Brad Cox evita seis meses de suspensión por el positivo de Life of Joy, que pierde el Fair Grounds Oaks</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.galopealdia.com/noticias/20261221-el-fin-de-semana-turf-dos-hermanas-y-el-arima-kinen-con-tres-grupos-en-japon</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Galope al Día</news:name>
-        <news:language>es</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-21T03:38:00+01:00</news:publication_date>
-      <news:title>El fin de semana turf: Dos Hermanas y el Arima Kinen, con tres grupos en Japón</news:title>
     </news:news>
   </url>
   <url>
