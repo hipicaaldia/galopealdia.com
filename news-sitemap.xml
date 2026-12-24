@@ -2,6 +2,50 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.galopealdia.com/noticias/20261224-la-zarzuela-reserva-el-30-de-diciembre-y-el-3-de-enero-para-sus-family-day</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Galope al Día</news:name>
+        <news:language>es</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24T03:29:30+01:00</news:publication_date>
+      <news:title>La Zarzuela reserva el 30 de diciembre y el 3 de enero para sus Family Day</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.galopealdia.com/noticias/20261224-king-george-vi-chase-kitzbuhel-encabeza-un-lote-de-nueve-en-kempton</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Galope al Día</news:name>
+        <news:language>es</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24T03:29:31+01:00</news:publication_date>
+      <news:title>King George VI Chase: Kitzbuhel encabeza un lote de nueve en Kempton</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.galopealdia.com/noticias/20261224-patrick-mullins-ante-el-king-george-de-kitzbuhel-es-tremendamente-ilusionante</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Galope al Día</news:name>
+        <news:language>es</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24T03:29:31+01:00</news:publication_date>
+      <news:title>Patrick Mullins, ante el King George de Kitzbuhel: «Es tremendamente ilusionante»</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.galopealdia.com/noticias/20261224-aintree-reune-49-participantes-en-siete-carreras-para-el-boxing-day</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Galope al Día</news:name>
+        <news:language>es</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24T03:29:31+01:00</news:publication_date>
+      <news:title>Aintree reúne 49 participantes en siete carreras para el Boxing Day</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.galopealdia.com/noticias/20261223-el-king-george-vi-chase-sale-con-nueve-declarados-lulamba-busca-un-triunfo-que</loc>
     <news:news>
       <news:publication>
@@ -98,17 +142,6 @@
       </news:publication>
       <news:publication_date>2026-12-22T13:34:26+01:00</news:publication_date>
       <news:title>Brad Cox evita seis meses de suspensión por el positivo de Life of Joy, que pierde el Fair Grounds Oaks</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.galopealdia.com/noticias/20261221-el-preakness-stakes-sube-a-3-millones-de-dolares-en-2027-y-ofrece-otro-millon-al</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Galope al Día</news:name>
-        <news:language>es</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-21T21:36:16+01:00</news:publication_date>
-      <news:title>El Preakness Stakes sube a 3 millones de dólares en 2027 y ofrece otro millón al ganador del Derby de Kentucky si repite</news:title>
     </news:news>
   </url>
 </urlset>
