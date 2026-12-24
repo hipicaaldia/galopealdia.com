@@ -24,6 +24,17 @@
     </news:news>
   </url>
   <url>
+    <loc>https://www.galopealdia.com/noticias/20261224-edouard-de-rothschild-contrario-a-abrir-el-arco-de-triunfo-a-los-castrados</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Galope al Día</news:name>
+        <news:language>es</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24T13:34:07+01:00</news:publication_date>
+      <news:title>Édouard de Rothschild, contrario a abrir el Arco de Triunfo a los castrados, presidirá el grupo que estudia su reforma</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.galopealdia.com/noticias/20261224-patrick-mullins-ante-el-king-george-de-kitzbuhel-es-tremendamente-ilusionante</loc>
     <news:news>
       <news:publication>
@@ -43,6 +54,17 @@
       </news:publication>
       <news:publication_date>2026-12-24T03:29:31+01:00</news:publication_date>
       <news:title>Aintree reúne 49 participantes en siete carreras para el Boxing Day</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.galopealdia.com/noticias/20261224-goliath-primer-caballo-entrenado-fuera-de-japon-que-corre-el-arima-kinen-saldra</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Galope al Día</news:name>
+        <news:language>es</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24T13:34:08+01:00</news:publication_date>
+      <news:title>Goliath, primer caballo entrenado fuera de Japón que corre el Arima Kinen, saldrá por el 16, un cajón que nunca ha ganado</news:title>
     </news:news>
   </url>
   <url>
@@ -76,50 +98,6 @@
       </news:publication>
       <news:publication_date>2026-12-22T21:45:27+01:00</news:publication_date>
       <news:title>Billy Loughnane suma 290 ganadores y bate el récord de Tony McCoy en una temporada británica, vigente desde 2002</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.galopealdia.com/noticias/20261222-goffs-supera-los-232-millones-de-euros-en-2026-nueve-mas-que-en-2025</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Galope al Día</news:name>
-        <news:language>es</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-22T03:35:05+01:00</news:publication_date>
-      <news:title>Goffs supera los 232 millones de euros en 2026, nueve más que en 2025</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.galopealdia.com/noticias/20261222-enchanted-lily-media-hermana-de-old-persian-se-presenta-en-wolverhampton</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Galope al Día</news:name>
-        <news:language>es</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-22T03:35:04+01:00</news:publication_date>
-      <news:title>Enchanted Lily, media hermana de Old Persian, se presenta en Wolverhampton</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.galopealdia.com/noticias/20261222-jagwar-busca-en-kempton-el-primer-king-george-para-jp-mcmanus</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Galope al Día</news:name>
-        <news:language>es</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-22T03:35:04+01:00</news:publication_date>
-      <news:title>Jagwar busca en Kempton el primer King George para JP McManus</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.galopealdia.com/noticias/20261222-kincsem-la-yegua-hungara-que-corrio-54-veces-y-nunca-perdio</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Galope al Día</news:name>
-        <news:language>es</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-22T03:35:04+01:00</news:publication_date>
-      <news:title>Kincsem, la yegua húngara que corrió 54 veces y nunca perdió</news:title>
     </news:news>
   </url>
   <url>
