@@ -17,6 +17,14 @@
 /noticias/20261003-la-zarzuela-reabre-el-10-de-septiembre-con-nueve-grandes-premios-hasta-noviembre.html /calendario 301
 /noticias/20261003-la-zarzuela-reabre-el-10-de-septiembre-con-nueve-grandes-premios-hasta-noviembre /calendario 301
 
+# fichas con el nombre mal escapado (24-12-2026)
+/estadisticas/preparadores/m-amp-m-racing.html /estadisticas/preparadores/m-m-racing 301
+/estadisticas/preparadores/m-amp-m-racing /estadisticas/preparadores/m-m-racing 301
+/estadisticas/propietarios/l-039-etoile.html /estadisticas/propietarios/l-etoile 301
+/estadisticas/propietarios/l-039-etoile /estadisticas/propietarios/l-etoile 301
+/estadisticas/propietarios/m-039-hammed-karimine.html /estadisticas/propietarios/m-hammed-karimine 301
+/estadisticas/propietarios/m-039-hammed-karimine /estadisticas/propietarios/m-hammed-karimine 301
+
 # backstage: noticias eliminadas desde el panel (estas líneas se quitan solas al recuperarlas)
 /noticias/20261101-pronostico-la-zarzuela-domingo-1-de-noviembre-going-commando-ire-favorito-en-el.html / 301
 /noticias/20261101-pronostico-la-zarzuela-domingo-1-de-noviembre-going-commando-ire-favorito-en-el / 301
