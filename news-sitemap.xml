@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.galopealdia.com/noticias/20261225-muere-david-willmot-expresidente-de-woodbine-y-criador-de-dos-triples-coronados</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Galope al Día</news:name>
+        <news:language>es</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-25T03:29:39+01:00</news:publication_date>
+      <news:title>Muere David Willmot, expresidente de Woodbine y criador de dos triples coronados</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.galopealdia.com/noticias/20261224-la-zarzuela-reserva-el-30-de-diciembre-y-el-3-de-enero-para-sus-family-day</loc>
     <news:news>
       <news:publication>
@@ -87,39 +98,6 @@
       </news:publication>
       <news:publication_date>2026-12-23T21:35:22+01:00</news:publication_date>
       <news:title>La Cox Plate de Cosmic Crusader, momento del año del World Pool: su mozo estuvo 18 días en coma en febrero</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.galopealdia.com/noticias/20261222-billy-loughnane-suma-290-ganadores-y-bate-el-record-de-tony-mccoy-en-una</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Galope al Día</news:name>
-        <news:language>es</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-22T21:45:27+01:00</news:publication_date>
-      <news:title>Billy Loughnane suma 290 ganadores y bate el récord de Tony McCoy en una temporada británica, vigente desde 2002</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.galopealdia.com/noticias/20261222-richard-fahey-deja-de-entrenar-tras-33-anos-3-597-ganadores-y-13-grupo-1-y-cede</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Galope al Día</news:name>
-        <news:language>es</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-22T13:34:27+01:00</news:publication_date>
-      <news:title>Richard Fahey deja de entrenar tras 33 años, 3.597 ganadores y 13 Grupo 1, y cede la cuadra a su hijo Peter</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.galopealdia.com/noticias/20261222-brad-cox-evita-seis-meses-de-suspension-por-el-positivo-de-life-of-joy-que</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Galope al Día</news:name>
-        <news:language>es</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-22T13:34:26+01:00</news:publication_date>
-      <news:title>Brad Cox evita seis meses de suspensión por el positivo de Life of Joy, que pierde el Fair Grounds Oaks</news:title>
     </news:news>
   </url>
 </urlset>
