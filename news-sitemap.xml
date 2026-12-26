@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.galopealdia.com/noticias/20261226-muere-a-los-83-anos-harro-remmert-que-gano-el-derby-aleman-como-jockey-y-ya-en</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Galope al Día</news:name>
+        <news:language>es</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T13:35:46+01:00</news:publication_date>
+      <news:title>Muere a los 83 años Harro Remmert, que ganó el Derby alemán como jockey y, ya en silla de ruedas, como preparador</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.galopealdia.com/noticias/20261226-loughnane-llega-a-290-victorias-y-deja-atras-la-marca-de-mccoy-en-una-temporada</loc>
     <news:news>
       <news:publication>
@@ -13,6 +24,28 @@
     </news:news>
   </url>
   <url>
+    <loc>https://www.galopealdia.com/noticias/20261226-smile-through-gana-de-punta-a-punta-el-nakayama-daishogai-la-gran-carrera-de</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Galope al Día</news:name>
+        <news:language>es</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T13:35:46+01:00</news:publication_date>
+      <news:title>Smile Through gana de punta a punta el Nakayama Daishogai, la gran carrera de obstáculos de Japón, con un antiguo jinete de concursos</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.galopealdia.com/noticias/20261226-star-spot-gana-invicto-el-hopeful-stakes-con-lemaire-y-deja-a-yutaka-take-sin-el</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Galope al Día</news:name>
+        <news:language>es</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T13:35:46+01:00</news:publication_date>
+      <news:title>Star Spot gana invicto el Hopeful Stakes con Lemaire y deja a Yutaka Take sin el pleno de Grados 1 llanos de la JRA</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.galopealdia.com/noticias/20261225-muere-david-willmot-expresidente-de-woodbine-y-criador-de-dos-triples-coronados</loc>
     <news:news>
       <news:publication>
@@ -21,72 +54,6 @@
       </news:publication>
       <news:publication_date>2026-12-25T03:29:39+01:00</news:publication_date>
       <news:title>Muere David Willmot, expresidente de Woodbine y criador de dos triples coronados</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.galopealdia.com/noticias/20261224-la-zarzuela-reserva-el-30-de-diciembre-y-el-3-de-enero-para-sus-family-day</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Galope al Día</news:name>
-        <news:language>es</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T03:29:30+01:00</news:publication_date>
-      <news:title>La Zarzuela reserva el 30 de diciembre y el 3 de enero para sus Family Day</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.galopealdia.com/noticias/20261224-king-george-vi-chase-kitzbuhel-encabeza-un-lote-de-nueve-en-kempton</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Galope al Día</news:name>
-        <news:language>es</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T03:29:31+01:00</news:publication_date>
-      <news:title>King George VI Chase: Kitzbuhel encabeza un lote de nueve en Kempton</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.galopealdia.com/noticias/20261224-edouard-de-rothschild-contrario-a-abrir-el-arco-de-triunfo-a-los-castrados</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Galope al Día</news:name>
-        <news:language>es</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T13:34:07+01:00</news:publication_date>
-      <news:title>Édouard de Rothschild, contrario a abrir el Arco de Triunfo a los castrados, presidirá el grupo que estudia su reforma</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.galopealdia.com/noticias/20261224-patrick-mullins-ante-el-king-george-de-kitzbuhel-es-tremendamente-ilusionante</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Galope al Día</news:name>
-        <news:language>es</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T03:29:31+01:00</news:publication_date>
-      <news:title>Patrick Mullins, ante el King George de Kitzbuhel: «Es tremendamente ilusionante»</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.galopealdia.com/noticias/20261224-aintree-reune-49-participantes-en-siete-carreras-para-el-boxing-day</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Galope al Día</news:name>
-        <news:language>es</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T03:29:31+01:00</news:publication_date>
-      <news:title>Aintree reúne 49 participantes en siete carreras para el Boxing Day</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.galopealdia.com/noticias/20261224-goliath-primer-caballo-entrenado-fuera-de-japon-que-corre-el-arima-kinen-saldra</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Galope al Día</news:name>
-        <news:language>es</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T13:34:08+01:00</news:publication_date>
-      <news:title>Goliath, primer caballo entrenado fuera de Japón que corre el Arima Kinen, saldrá por el 16, un cajón que nunca ha ganado</news:title>
     </news:news>
   </url>
 </urlset>
