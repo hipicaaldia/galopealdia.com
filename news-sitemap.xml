@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.galopealdia.com/noticias/20261226-loughnane-llega-a-290-victorias-y-deja-atras-la-marca-de-mccoy-en-una-temporada</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Galope al Día</news:name>
+        <news:language>es</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T03:21:10+01:00</news:publication_date>
+      <news:title>Loughnane llega a 290 victorias y deja atrás la marca de McCoy en una temporada</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.galopealdia.com/noticias/20261225-muere-david-willmot-expresidente-de-woodbine-y-criador-de-dos-triples-coronados</loc>
     <news:news>
       <news:publication>
@@ -76,28 +87,6 @@
       </news:publication>
       <news:publication_date>2026-12-24T13:34:08+01:00</news:publication_date>
       <news:title>Goliath, primer caballo entrenado fuera de Japón que corre el Arima Kinen, saldrá por el 16, un cajón que nunca ha ganado</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.galopealdia.com/noticias/20261223-el-king-george-vi-chase-sale-con-nueve-declarados-lulamba-busca-un-triunfo-que</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Galope al Día</news:name>
-        <news:language>es</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-23T13:33:53+01:00</news:publication_date>
-      <news:title>El King George VI Chase sale con nueve declarados: Lulamba busca un triunfo que no logra un cinco años desde 1950</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.galopealdia.com/noticias/20261223-la-cox-plate-de-cosmic-crusader-momento-del-ano-del-world-pool-su-mozo-estuvo-18</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Galope al Día</news:name>
-        <news:language>es</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-23T21:35:22+01:00</news:publication_date>
-      <news:title>La Cox Plate de Cosmic Crusader, momento del año del World Pool: su mozo estuvo 18 días en coma en febrero</news:title>
     </news:news>
   </url>
 </urlset>
