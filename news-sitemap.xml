@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.galopealdia.com/noticias/20261227-diez-cuerpos-sin-apurarse-mighty-park-arrasa-en-el-grupo-i-para-novatos-de</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Galope al Día</news:name>
+        <news:language>es</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27T03:30:08+01:00</news:publication_date>
+      <news:title>Diez cuerpos sin apurarse: Mighty Park arrasa en el Grupo I para novatos de Leopardstown</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.galopealdia.com/noticias/20261227-46-756-personas-en-santa-anita-su-mayor-estreno-de-temporada-desde-1989</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Galope al Día</news:name>
+        <news:language>es</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27T03:30:08+01:00</news:publication_date>
+      <news:title>46.756 personas en Santa Anita, su mayor estreno de temporada desde 1989</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.galopealdia.com/noticias/20261226-lulamba-arrasa-por-13-cuerpos-en-el-king-george-vi-chase-y-es-el-primer-cinco</loc>
     <news:news>
       <news:publication>
@@ -87,17 +109,6 @@
       </news:publication>
       <news:publication_date>2026-12-26T13:35:46+01:00</news:publication_date>
       <news:title>Star Spot gana invicto el Hopeful Stakes con Lemaire y deja a Yutaka Take sin el pleno de Grados 1 llanos de la JRA</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.galopealdia.com/noticias/20261225-muere-david-willmot-expresidente-de-woodbine-y-criador-de-dos-triples-coronados</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Galope al Día</news:name>
-        <news:language>es</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-25T03:29:39+01:00</news:publication_date>
-      <news:title>Muere David Willmot, expresidente de Woodbine y criador de dos triples coronados</news:title>
     </news:news>
   </url>
 </urlset>
