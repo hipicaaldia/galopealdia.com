@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.galopealdia.com/noticias/20261227-marine-nationale-vuelve-a-ganar-20-meses-despues-en-el-grado-1-de-leopardstown</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Galope al Día</news:name>
+        <news:language>es</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27T21:33:35+01:00</news:publication_date>
+      <news:title>Marine Nationale vuelve a ganar 20 meses después en el Grado 1 de Leopardstown, en el que cayó el favorito Majborough</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.galopealdia.com/noticias/20261227-crystal-island-gana-el-kauto-star-novices-chase-y-da-a-henderson-y-de-boinville</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Galope al Día</news:name>
+        <news:language>es</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27T21:33:34+01:00</news:publication_date>
+      <news:title>Crystal Island gana el Kauto Star Novices&amp;#39; Chase y da a Henderson y De Boinville otro Grado 1 en Kempton, un día después del King George</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.galopealdia.com/noticias/20261227-diez-cuerpos-sin-apurarse-mighty-park-arrasa-en-el-grupo-i-para-novatos-de</loc>
     <news:news>
       <news:publication>
