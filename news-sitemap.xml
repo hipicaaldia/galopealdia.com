@@ -2,6 +2,50 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.galopealdia.com/noticias/20261228-jaime-gelabert-y-nico-valle-firman-un-doblete-cada-uno-en-la-ultima-jornada-del</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Galope al Día</news:name>
+        <news:language>es</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T21:36:33+01:00</news:publication_date>
+      <news:title>Jaime Gelabert y Nico Valle firman un doblete cada uno en la última jornada del año en Dos Hermanas</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.galopealdia.com/noticias/20261228-fishery-lane-gana-el-welsh-grand-national-a-33-1-y-completa-el-gran-dia-de-su</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Galope al Día</news:name>
+        <news:language>es</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T21:36:34+01:00</news:publication_date>
+      <news:title>Fishery Lane gana el Welsh Grand National a 33-1 y completa el gran día de su dueño, media hora después del Savills Chase</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.galopealdia.com/noticias/20261228-i-ll-sort-that-gana-de-punta-a-punta-el-christmas-hurdle-de-leopardstown-en-el</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Galope al Día</news:name>
+        <news:language>es</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T21:36:34+01:00</news:publication_date>
+      <news:title>I&amp;#39;ll Sort That gana de punta a punta el Christmas Hurdle de Leopardstown, en el que cayó la favorita Wodhooh</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.galopealdia.com/noticias/20261228-final-demand-vuelve-a-batir-a-fact-to-file-y-gaelic-warrior-en-el-savills-chase</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Galope al Día</news:name>
+        <news:language>es</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T21:36:34+01:00</news:publication_date>
+      <news:title>Final Demand vuelve a batir a Fact To File y Gaelic Warrior en el Savills Chase, con los cinco primeros de Willie Mullins</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.galopealdia.com/noticias/20261228-jack-kennedy-se-fractura-la-pelvis-al-caer-en-la-ultima-valla-en-leopardstown</loc>
     <news:news>
       <news:publication>
@@ -10,6 +54,28 @@
       </news:publication>
       <news:publication_date>2026-12-28T03:36:15+01:00</news:publication_date>
       <news:title>Jack Kennedy se fractura la pelvis al caer en la última valla en Leopardstown</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.galopealdia.com/noticias/20261228-santa-anita-suspende-las-carreras-de-nochevieja-y-ano-nuevo-por-los-temporales</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Galope al Día</news:name>
+        <news:language>es</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T21:36:33+01:00</news:publication_date>
+      <news:title>Santa Anita suspende las carreras de Nochevieja y Año Nuevo por los temporales de El Niño</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.galopealdia.com/noticias/20261228-forever-young-se-despide-este-martes-en-el-tokyo-daishoten-saldra-por-el-cajon-5</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Galope al Día</news:name>
+        <news:language>es</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T21:36:33+01:00</news:publication_date>
+      <news:title>Forever Young se despide este martes en el Tokyo Daishoten: saldrá por el cajón 5 entre quince caballos, con Diktaean enfrente</news:title>
     </news:news>
   </url>
   <url>
@@ -98,83 +164,6 @@
       </news:publication>
       <news:publication_date>2026-12-27T03:30:08+01:00</news:publication_date>
       <news:title>46.756 personas en Santa Anita, su mayor estreno de temporada desde 1989</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.galopealdia.com/noticias/20261226-lulamba-arrasa-por-13-cuerpos-en-el-king-george-vi-chase-y-es-el-primer-cinco</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Galope al Día</news:name>
-        <news:language>es</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-26T21:34:20+01:00</news:publication_date>
-      <news:title>Lulamba arrasa por 13 cuerpos en el King George VI Chase y es el primer cinco años que lo gana desde 1950</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.galopealdia.com/noticias/20261226-muere-a-los-83-anos-harro-remmert-que-gano-el-derby-aleman-como-jockey-y-ya-en</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Galope al Día</news:name>
-        <news:language>es</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-26T13:35:46+01:00</news:publication_date>
-      <news:title>Muere a los 83 años Harro Remmert, que ganó el Derby alemán como jockey y, ya en silla de ruedas, como preparador</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.galopealdia.com/noticias/20261226-jet-of-stars-gana-por-11-cuerpos-la-formby-novices-hurdle-y-da-a-brian-hughes-su</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Galope al Día</news:name>
-        <news:language>es</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-26T21:34:19+01:00</news:publication_date>
-      <news:title>Jet Of Stars gana por 11 cuerpos la Formby Novices&amp;#39; Hurdle y da a Brian Hughes su segundo Grado 1, ocho años después</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.galopealdia.com/noticias/20261226-alexei-vuelve-a-ganar-a-mydaddypaddy-en-la-christmas-hurdle-y-da-a-brendan</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Galope al Día</news:name>
-        <news:language>es</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-26T21:34:19+01:00</news:publication_date>
-      <news:title>Alexei vuelve a ganar a Mydaddypaddy en la Christmas Hurdle y da a Brendan Powell su primer Grado 1</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.galopealdia.com/noticias/20261226-mighty-park-gana-el-racing-post-novice-chase-de-leopardstown-en-el-que-murio-su</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Galope al Día</news:name>
-        <news:language>es</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-26T21:34:18+01:00</news:publication_date>
-      <news:title>Mighty Park gana el Racing Post Novice Chase de Leopardstown, en el que murió su compañero de cuadra Anzadam</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.galopealdia.com/noticias/20261226-smile-through-gana-de-punta-a-punta-el-nakayama-daishogai-la-gran-carrera-de</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Galope al Día</news:name>
-        <news:language>es</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-26T13:35:46+01:00</news:publication_date>
-      <news:title>Smile Through gana de punta a punta el Nakayama Daishogai, la gran carrera de obstáculos de Japón, con un antiguo jinete de concursos</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.galopealdia.com/noticias/20261226-star-spot-gana-invicto-el-hopeful-stakes-con-lemaire-y-deja-a-yutaka-take-sin-el</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Galope al Día</news:name>
-        <news:language>es</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-26T13:35:46+01:00</news:publication_date>
-      <news:title>Star Spot gana invicto el Hopeful Stakes con Lemaire y deja a Yutaka Take sin el pleno de Grados 1 llanos de la JRA</news:title>
     </news:news>
   </url>
 </urlset>
