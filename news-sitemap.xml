@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.galopealdia.com/noticias/20261228-jack-kennedy-se-fractura-la-pelvis-al-caer-en-la-ultima-valla-en-leopardstown</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Galope al Día</news:name>
+        <news:language>es</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T03:36:15+01:00</news:publication_date>
+      <news:title>Jack Kennedy se fractura la pelvis al caer en la última valla en Leopardstown</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.galopealdia.com/noticias/20261227-marine-nationale-vuelve-a-ganar-20-meses-despues-en-el-grado-1-de-leopardstown</loc>
     <news:news>
       <news:publication>
@@ -87,17 +98,6 @@
       </news:publication>
       <news:publication_date>2026-12-26T13:35:46+01:00</news:publication_date>
       <news:title>Muere a los 83 años Harro Remmert, que ganó el Derby alemán como jockey y, ya en silla de ruedas, como preparador</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.galopealdia.com/noticias/20261226-loughnane-llega-a-290-victorias-y-deja-atras-la-marca-de-mccoy-en-una-temporada</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Galope al Día</news:name>
-        <news:language>es</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-26T03:21:10+01:00</news:publication_date>
-      <news:title>Loughnane llega a 290 victorias y deja atrás la marca de McCoy en una temporada</news:title>
     </news:news>
   </url>
   <url>
