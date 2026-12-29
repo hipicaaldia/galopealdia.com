@@ -13,6 +13,17 @@
     </news:news>
   </url>
   <url>
+    <loc>https://www.galopealdia.com/noticias/20261229-finger-gana-el-tokyo-daishoten-y-forever-young-se-despide-con-un-cuarto-puesto</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Galope al Día</news:name>
+        <news:language>es</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T13:35:47+01:00</news:publication_date>
+      <news:title>Finger gana el Tokyo Daishoten y Forever Young se despide con un cuarto puesto, su primera derrota en Japón</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.galopealdia.com/noticias/20261228-jaime-gelabert-y-nico-valle-firman-un-doblete-cada-uno-en-la-ultima-jornada-del</loc>
     <news:news>
       <news:publication>
@@ -131,50 +142,6 @@
       </news:publication>
       <news:publication_date>2026-12-27T21:33:34+01:00</news:publication_date>
       <news:title>Crystal Island gana el Kauto Star Novices&amp;#39; Chase y da a Henderson y De Boinville otro Grado 1 en Kempton, un día después del King George</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.galopealdia.com/noticias/20261227-diez-cuerpos-sin-apurarse-mighty-park-arrasa-en-el-grupo-i-para-novatos-de</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Galope al Día</news:name>
-        <news:language>es</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T03:30:08+01:00</news:publication_date>
-      <news:title>Diez cuerpos sin apurarse: Mighty Park arrasa en el Grupo I para novatos de Leopardstown</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.galopealdia.com/noticias/20261227-croix-du-nord-gana-el-arima-kinen-por-un-cuello-y-se-convierte-en-el-caballo-con</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Galope al Día</news:name>
-        <news:language>es</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T13:34:01+01:00</news:publication_date>
-      <news:title>Croix du Nord gana el Arima Kinen por un cuello y se convierte en el caballo con más ganancias de la historia de la JRA</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.galopealdia.com/noticias/20261227-bless-her-captivator-y-where-luck-lives-ganan-a-los-favoritos-en-los-tres-grados</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Galope al Día</news:name>
-        <news:language>es</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T13:34:02+01:00</news:publication_date>
-      <news:title>Bless Her, Captivator y Where Luck Lives ganan a los favoritos en los tres Grados 1 del estreno de Santa Anita</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.galopealdia.com/noticias/20261227-46-756-personas-en-santa-anita-su-mayor-estreno-de-temporada-desde-1989</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Galope al Día</news:name>
-        <news:language>es</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T03:30:08+01:00</news:publication_date>
-      <news:title>46.756 personas en Santa Anita, su mayor estreno de temporada desde 1989</news:title>
     </news:news>
   </url>
 </urlset>
