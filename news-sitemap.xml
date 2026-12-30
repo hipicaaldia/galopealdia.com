@@ -13,6 +13,28 @@
     </news:news>
   </url>
   <url>
+    <loc>https://www.galopealdia.com/noticias/20261230-pablo-laborde-gana-la-copa-volvo-de-amazonas-y-gentlemen-en-la-ultima-jornada</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Galope al Día</news:name>
+        <news:language>es</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T21:34:48+01:00</news:publication_date>
+      <news:title>Pablo Laborde gana la Copa Volvo de amazonas y gentlemen en la última jornada del año en La Zarzuela</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.galopealdia.com/noticias/20261230-billy-loughnane-llega-a-307-victorias-y-bate-el-record-de-mccoy-de-ganadores-en</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Galope al Día</news:name>
+        <news:language>es</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T21:34:48+01:00</news:publication_date>
+      <news:title>Billy Loughnane llega a 307 victorias y bate el récord de McCoy de ganadores en un año en Gran Bretaña</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.galopealdia.com/noticias/20261230-pronostico-la-zarzuela-miercoles-30-de-diciembre-mauro-favorito-en-la-copa-volvo</loc>
     <news:news>
       <news:publication>
@@ -101,17 +123,6 @@
     </news:news>
   </url>
   <url>
-    <loc>https://www.galopealdia.com/noticias/20261228-jack-kennedy-se-fractura-la-pelvis-al-caer-en-la-ultima-valla-en-leopardstown</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Galope al Día</news:name>
-        <news:language>es</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28T03:36:15+01:00</news:publication_date>
-      <news:title>Jack Kennedy se fractura la pelvis al caer en la última valla en Leopardstown</news:title>
-    </news:news>
-  </url>
-  <url>
     <loc>https://www.galopealdia.com/noticias/20261228-santa-anita-suspende-las-carreras-de-nochevieja-y-ano-nuevo-por-los-temporales</loc>
     <news:news>
       <news:publication>
@@ -131,28 +142,6 @@
       </news:publication>
       <news:publication_date>2026-12-28T21:36:33+01:00</news:publication_date>
       <news:title>Forever Young se despide este martes en el Tokyo Daishoten: saldrá por el cajón 5 entre quince caballos, con Diktaean enfrente</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.galopealdia.com/noticias/20261228-night-of-thunder-repite-como-semental-campeon-de-gran-bretana-e-irlanda-con</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Galope al Día</news:name>
-        <news:language>es</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28T13:34:36+01:00</news:publication_date>
-      <news:title>Night Of Thunder repite como semental campeón de Gran Bretaña e Irlanda, con Ombudsman y Bow Echo al frente de sus hijos</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.galopealdia.com/noticias/20261228-muere-de-forma-repentina-a-los-ocho-anos-stay-inside-ganador-del-golden-slipper</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Galope al Día</news:name>
-        <news:language>es</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28T13:34:35+01:00</news:publication_date>
-      <news:title>Muere de forma repentina a los ocho años Stay Inside, ganador del Golden Slipper de 2021 y semental en alza en Australia</news:title>
     </news:news>
   </url>
 </urlset>
