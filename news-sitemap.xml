@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.galopealdia.com/noticias/20270103-pronostico-la-zarzuela-domingo-3-de-enero-harbour-prince-gb-favorito-en-el</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Galope al Día</news:name>
+        <news:language>es</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T03:01:21+01:00</news:publication_date>
+      <news:title>Pronóstico La Zarzuela (domingo 3 de enero): Harbour Prince (GB), favorito en el Premio Diurno</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.galopealdia.com/noticias/20261230-pronostico-la-zarzuela-miercoles-30-de-diciembre-mauro-favorito-en-la-copa-volvo</loc>
     <news:news>
       <news:publication>
