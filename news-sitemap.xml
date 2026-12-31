@@ -13,6 +13,17 @@
     </news:news>
   </url>
   <url>
+    <loc>https://www.galopealdia.com/noticias/20261231-billy-loughnane-gana-cinco-carreras-en-lingfield-el-ultimo-dia-del-ano-y-deja-su</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Galope al Día</news:name>
+        <news:language>es</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-31T21:37:07+01:00</news:publication_date>
+      <news:title>Billy Loughnane gana cinco carreras en Lingfield el último día del año y deja su récord en 312 victorias</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.galopealdia.com/noticias/20261231-las-carreras-de-caballos-aportan-255-millones-de-libras-al-ano-a-la-economia-de</loc>
     <news:news>
       <news:publication>
@@ -46,6 +57,39 @@
     </news:news>
   </url>
   <url>
+    <loc>https://www.galopealdia.com/noticias/20261231-into-mischief-es-el-semental-campeon-de-norteamerica-por-octavo-ano-seguido-un</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Galope al Día</news:name>
+        <news:language>es</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-31T21:37:07+01:00</news:publication_date>
+      <news:title>Into Mischief es el semental campeón de Norteamérica por octavo año seguido, un récord en la era moderna</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.galopealdia.com/noticias/20261231-cheltenham-agota-las-entradas-de-ano-nuevo-y-espera-un-record-de-46-000-personas</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Galope al Día</news:name>
+        <news:language>es</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-31T21:37:06+01:00</news:publication_date>
+      <news:title>Cheltenham agota las entradas de Año Nuevo y espera un récord de 46.000 personas, pendiente de la borrasca Eric</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.galopealdia.com/noticias/20261231-clement-lefebvre-acaba-2026-como-campeon-de-los-jinetes-de-obstaculos-en-francia</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Galope al Día</news:name>
+        <news:language>es</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-31T21:37:06+01:00</news:publication_date>
+      <news:title>Clément Lefebvre acaba 2026 como campeón de los jinetes de obstáculos en Francia pese a pasar cinco meses de baja</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.galopealdia.com/noticias/20261230-pablo-laborde-gana-la-copa-volvo-de-amazonas-y-gentlemen-en-la-ultima-jornada</loc>
     <news:news>
       <news:publication>
@@ -65,28 +109,6 @@
       </news:publication>
       <news:publication_date>2026-12-30T21:34:48+01:00</news:publication_date>
       <news:title>Billy Loughnane llega a 307 victorias y bate el récord de McCoy de ganadores en un año en Gran Bretaña</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.galopealdia.com/noticias/20261229-lossiemouth-repite-en-el-december-hurdle-por-15-cuerpos-e-iguala-los-13-grados-1</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Galope al Día</news:name>
-        <news:language>es</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T21:35:49+01:00</news:publication_date>
-      <news:title>Lossiemouth repite en el December Hurdle por 15 cuerpos e iguala los 13 Grados 1 de Honeysuckle</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.galopealdia.com/noticias/20261229-smokehouse-gana-a-12-1-el-challow-hurdle-de-newbury-grado-1-que-se-corrio-en</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Galope al Día</news:name>
-        <news:language>es</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T21:35:49+01:00</news:publication_date>
-      <news:title>Smokehouse gana a 12-1 el Challow Hurdle de Newbury, Grado 1 que se corrió en memoria de Tom O&amp;#39;Brien</news:title>
     </news:news>
   </url>
 </urlset>
