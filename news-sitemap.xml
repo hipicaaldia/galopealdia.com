@@ -2,14 +2,36 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
-    <loc>https://www.galopealdia.com/noticias/20270103-pronostico-la-zarzuela-domingo-3-de-enero-harbour-prince-gb-favorito-en-el</loc>
+    <loc>https://www.galopealdia.com/noticias/20270101-cheltenham-encabeza-las-carreras-de-ano-nuevo-en-gran-bretana-e-irlanda</loc>
     <news:news>
       <news:publication>
         <news:name>Galope al Día</news:name>
         <news:language>es</news:language>
       </news:publication>
-      <news:publication_date>2026-12-30T03:01:21+01:00</news:publication_date>
-      <news:title>Pronóstico La Zarzuela (domingo 3 de enero): Harbour Prince (GB), favorito en el Premio Diurno</news:title>
+      <news:publication_date>2027-01-01T03:23:49+01:00</news:publication_date>
+      <news:title>Cheltenham encabeza las carreras de Año Nuevo en Gran Bretaña e Irlanda</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.galopealdia.com/noticias/20270101-france-galop-publica-decisiones-disciplinarias-con-imagenes-del-prix-du-val-d</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Galope al Día</news:name>
+        <news:language>es</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01T03:23:48+01:00</news:publication_date>
+      <news:title>France Galop publica decisiones disciplinarias con imágenes del Prix du Val d&amp;#39;Orne</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.galopealdia.com/noticias/20270101-billy-loughnane-llega-a-las-300-victorias-en-un-ano-en-gran-bretana</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Galope al Día</news:name>
+        <news:language>es</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01T03:23:48+01:00</news:publication_date>
+      <news:title>Billy Loughnane llega a las 300 victorias en un año en Gran Bretaña</news:title>
     </news:news>
   </url>
   <url>
