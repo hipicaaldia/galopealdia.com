@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.galopealdia.com/noticias/20270101-the-big-westerner-gana-la-carrera-de-ano-nuevo-en-tramore-y-se-postula-para-la</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Galope al Día</news:name>
+        <news:language>es</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01T21:37:53+01:00</news:publication_date>
+      <news:title>The Big Westerner gana la carrera de Año Nuevo en Tramore y se postula para la Irish Gold Cup</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.galopealdia.com/noticias/20270101-cheltenham-encabeza-las-carreras-de-ano-nuevo-en-gran-bretana-e-irlanda</loc>
     <news:news>
       <news:publication>
@@ -32,6 +43,28 @@
       </news:publication>
       <news:publication_date>2027-01-01T03:23:48+01:00</news:publication_date>
       <news:title>Billy Loughnane llega a las 300 victorias en un año en Gran Bretaña</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.galopealdia.com/noticias/20270101-la-lluvia-y-la-nieve-suspenden-la-reunion-de-ano-nuevo-en-cheltenham-que-tenia</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Galope al Día</news:name>
+        <news:language>es</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01T21:37:53+01:00</news:publication_date>
+      <news:title>La lluvia y la nieve suspenden la reunión de Año Nuevo en Cheltenham, que tenía vendidas las 46.000 entradas</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.galopealdia.com/noticias/20270101-muere-a-los-85-anos-bill-heiligbrodt-propietario-de-mitole-campeon-de-velocistas</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Galope al Día</news:name>
+        <news:language>es</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01T21:37:53+01:00</news:publication_date>
+      <news:title>Muere a los 85 años Bill Heiligbrodt, propietario de Mitole, campeón de velocistas y ganador de la Breeders&amp;#39; Cup Sprint</news:title>
     </news:news>
   </url>
   <url>
@@ -109,28 +142,6 @@
       </news:publication>
       <news:publication_date>2026-12-31T21:37:06+01:00</news:publication_date>
       <news:title>Clément Lefebvre acaba 2026 como campeón de los jinetes de obstáculos en Francia pese a pasar cinco meses de baja</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.galopealdia.com/noticias/20261230-pablo-laborde-gana-la-copa-volvo-de-amazonas-y-gentlemen-en-la-ultima-jornada</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Galope al Día</news:name>
-        <news:language>es</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-30T21:34:48+01:00</news:publication_date>
-      <news:title>Pablo Laborde gana la Copa Volvo de amazonas y gentlemen en la última jornada del año en La Zarzuela</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.galopealdia.com/noticias/20261230-billy-loughnane-llega-a-307-victorias-y-bate-el-record-de-mccoy-de-ganadores-en</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Galope al Día</news:name>
-        <news:language>es</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-30T21:34:48+01:00</news:publication_date>
-      <news:title>Billy Loughnane llega a 307 victorias y bate el récord de McCoy de ganadores en un año en Gran Bretaña</news:title>
     </news:news>
   </url>
 </urlset>
