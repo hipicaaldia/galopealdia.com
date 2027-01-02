@@ -2,6 +2,39 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.galopealdia.com/noticias/20270102-flavien-prat-cierra-2026-con-un-record-de-463-millones-de-dolares-en-premios-en</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Galope al Día</news:name>
+        <news:language>es</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-02T13:34:03+01:00</news:publication_date>
+      <news:title>Flavien Prat cierra 2026 con un récord de 46,3 millones de dólares en premios en Norteamérica</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.galopealdia.com/noticias/20270102-quddwah-repite-en-la-zabeel-mile-de-meydan-y-da-a-ed-crisford-su-segundo-grupo-2</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Galope al Día</news:name>
+        <news:language>es</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-02T13:34:03+01:00</news:publication_date>
+      <news:title>Quddwah repite en la Zabeel Mile de Meydan y da a Ed Crisford su segundo Grupo 2 en Dubái</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.galopealdia.com/noticias/20270102-solid-state-gana-en-sha-tin-y-apunta-al-classic-mile-de-hong-kong</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Galope al Día</news:name>
+        <news:language>es</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-02T13:34:02+01:00</news:publication_date>
+      <news:title>Solid State gana en Sha Tin y apunta al Classic Mile de Hong Kong</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.galopealdia.com/noticias/20270101-the-big-westerner-gana-la-carrera-de-ano-nuevo-en-tramore-y-se-postula-para-la</loc>
     <news:news>
       <news:publication>
@@ -76,39 +109,6 @@
       </news:publication>
       <news:publication_date>2026-12-31T21:37:07+01:00</news:publication_date>
       <news:title>Billy Loughnane gana cinco carreras en Lingfield el último día del año y deja su récord en 312 victorias</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.galopealdia.com/noticias/20261231-las-carreras-de-caballos-aportan-255-millones-de-libras-al-ano-a-la-economia-de</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Galope al Día</news:name>
-        <news:language>es</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-31T03:31:16+01:00</news:publication_date>
-      <news:title>Las carreras de caballos aportan 255 millones de libras al año a la economía de Gales</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.galopealdia.com/noticias/20261231-307-ganadores-billy-loughnane-deja-atras-el-record-britanico-de-mccoy</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Galope al Día</news:name>
-        <news:language>es</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-31T03:31:15+01:00</news:publication_date>
-      <news:title>307 ganadores: Billy Loughnane deja atrás el récord británico de McCoy</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.galopealdia.com/noticias/20261231-un-hocico-salva-a-mets-ta-ceinture-en-taunton-ante-un-rival-a-33-1</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Galope al Día</news:name>
-        <news:language>es</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-31T03:31:15+01:00</news:publication_date>
-      <news:title>Un hocico salva a Mets Ta Ceinture en Taunton ante un rival a 33/1</news:title>
     </news:news>
   </url>
   <url>
